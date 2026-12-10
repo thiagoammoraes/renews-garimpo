@@ -18,7 +18,7 @@ editorias:
   - {id: business_resultado, re: '\b(lucro|prejuizo|receita liquida|ebitda|resultado do (primeiro|segundo|terceiro|quarto|\d)|trimestre|balanco|earnings|quarterly|revenue|guidance)\b'}
   - {id: finance, re: '\b(copom|selic|juros|banco central|bc |ibovespa|dolar|cambio|inflacao|ipca|igp-m|credito|bancos?|cvm|tesouro direto|fed funds|treasur)\b'}
   - {id: ia, re: '\b(inteligencia artificial|\bia\b|openai|chatgpt|anthropic|claude|gemini|llm|modelo de linguagem|nvidia|artificial intelligence|\bai\b)\b'}
-  - {id: geopolitica, re: '\b(guerra|cessar-fogo|sancoes|otan|onu|g7|g20|brics|ucrania|russia|israel|gaza|iran|iraniano|teera|china e eua|taiwan|cupula|war|ceasefire|sanctions|nato|kremlin|putin|zelensky)\b'}
+  - {id: geopolitica, re: '\b(guerra|cessar-fogo|sancoes|otan|onu|g7|g20|brics|ucrania|russia|israel|gaza|iran|iraniano|teera|china e eua|taiwan|cupula|war|ceasefire|sanctions|nato|kremlin|putin|zelensky|netanyahu|primeiro-ministro|prime minister|premie)\b'}
   - {id: eua, re: '\b(fed|federal reserve|trump|casa branca|white house|wall street|estados unidos|eua|tarifa|tariff|powell)\b'}
   - {id: politica, re: '\b(congresso|camara dos deputados|senado|stf|lula|governo federal|ministro|ministra|eleicao|eleicoes|pec|projeto de lei|bolsonaro|tse|planalto|haddad)\b'}
   - {id: realestate, re: '\b(imobiliari[oa]|incorporadora|aluguel|fii|fundos? imobiliarios?|minha casa minha vida|credito imobiliario|real estate)\b'}
