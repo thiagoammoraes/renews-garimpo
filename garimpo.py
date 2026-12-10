@@ -175,7 +175,7 @@ def ler_x(estado):
     q = "(" + " OR ".join(f"from:{c}" for c in xc["contas"]) + f") since_time:{since} -filter:replies -filter:nativeretweets"
     r = requests.post(
         "https://api.apify.com/v2/acts/kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest/run-sync-get-dataset-items",
-        params={"token": tok, "timeout": 120},
+        params={"timeout": 120}, headers={"Authorization": f"Bearer {tok}"},
         json={"searchTerms": [q], "maxItems": xc["max_itens"], "queryType": "Latest"}, timeout=150)
     r.raise_for_status()
     dados = r.json() if r.content else []
@@ -338,8 +338,10 @@ def main():
         xi, xnota = ler_x(estado)
         brutos += [x for x in xi if x]
         cont["x"] = xnota
+    except requests.HTTPError as e:
+        erros["x"] = f"HTTP {e.response.status_code} no Apify" + (" (token inválido)" if e.response.status_code == 401 else "")
     except Exception as e:
-        erros["x"] = f"{e.__class__.__name__}: {str(e)[:120]}"
+        erros["x"] = e.__class__.__name__
 
     # novas = URL nunca vista e (sem data ou dentro da janela)
     limite = AGORA - JANELA
