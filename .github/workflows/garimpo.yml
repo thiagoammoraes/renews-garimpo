@@ -1,0 +1,42 @@
+name: garimpo
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # o GitHub pode atrasar alguns minutos nos horários cheios
+  workflow_dispatch: {}
+concurrency:
+  group: garimpo
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  garimpo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Traz a memória da rodada anterior (branch dados)
+        run: |
+          mkdir -p dados
+          if git ls-remote --exit-code origin dados >/dev/null 2>&1; then
+            git fetch -q --depth=1 origin dados
+            git archive FETCH_HEAD | tar -x -C dados
+          fi
+      - name: Garimpa
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          AVISO_URL: ${{ secrets.AVISO_URL }}
+        run: python garimpo.py dados
+      - name: Publica na branch dados (um commit só, sem histórico)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dados
+          git init -q -b dados
+          git add -A
+          git -c user.name="renews-garimpo" -c user.email="renews-garimpo@users.noreply.github.com" commit -qm "garimpo $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" dados

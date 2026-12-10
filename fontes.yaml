@@ -1,0 +1,133 @@
+# renews · garimpo · fontes e regras (sem IA)
+# Editar aqui muda o robô na rodada seguinte. Palavra-chave nova de editoria: só com o ✅ do Thiago (roteiro, seção 3).
+
+# Os 25 veículos da seção 1 do 00-producao.md (domínio → nome). Item de outro domínio entra só como pista.
+veiculos:
+  braziljournal.com: Brazil Journal
+  pipelinevalor.globo.com: Pipeline
+  neofeed.com.br: NeoFeed
+  startups.com.br: Startups
+  bloomberglinea.com.br: Bloomberg Línea
+  forbes.com.br: Forbes
+  forbes.com: Forbes
+  exame.com: Exame
+  investnews.com.br: InvestNews
+  finance.yahoo.com: Yahoo Finance
+  bbc.com: BBC
+  bbc.co.uk: BBC
+  cnbc.com: CNBC
+  infomoney.com.br: InfoMoney
+  poder360.com.br: Poder360
+  theguardian.com: The Guardian
+  intercept.com.br: The Intercept
+  theintercept.com: The Intercept
+  techcrunch.com: TechCrunch
+  theverge.com: The Verge
+  engadget.com: Engadget
+  g1.globo.com: G1
+  ge.globo.com: G1
+  cnnbrasil.com.br: CNN
+  cnn.com: CNN
+  r7.com: R7
+  metropoles.com: Metrópoles
+  terra.com.br: Terra
+  jornal.usp.br: Jornal da USP
+  notjournal.com.br: Not Journal
+
+# Paywall: entra só como pista (roteiro: nunca matéria com paywall).
+paywall: [pipelinevalor.globo.com, valor.globo.com, ft.com, wsj.com, bloomberg.com, estadao.com.br, folha.uol.com.br, oglobo.globo.com]
+
+# RSS direto. tipo: veiculo | primaria | pista
+rss:
+  # veículos
+  - {nome: Brazil Journal, url: "https://braziljournal.com/feed/", tipo: veiculo}
+  - {nome: NeoFeed, url: "https://neofeed.com.br/feed/", tipo: veiculo}
+  - {nome: Startups, url: "https://startups.com.br/feed/", tipo: veiculo}
+  - {nome: Bloomberg Línea, url: "https://www.bloomberglinea.com.br/arc/outboundfeeds/rss/?outputType=xml", tipo: veiculo}
+  - {nome: Forbes, url: "https://forbes.com.br/feed/", tipo: veiculo}
+  - {nome: Exame, url: "https://exame.com/feed/", tipo: veiculo}
+  - {nome: InvestNews, url: "https://investnews.com.br/feed/", tipo: veiculo}
+  - {nome: BBC, url: "https://feeds.bbci.co.uk/portuguese/rss.xml", tipo: veiculo}
+  - {nome: BBC, url: "https://feeds.bbci.co.uk/news/world/rss.xml", tipo: veiculo}
+  - {nome: BBC, url: "https://feeds.bbci.co.uk/news/business/rss.xml", tipo: veiculo}
+  - {nome: CNBC, url: "https://www.cnbc.com/id/100003114/device/rss/rss.html", tipo: veiculo}
+  - {nome: CNBC, url: "https://www.cnbc.com/id/10000664/device/rss/rss.html", tipo: veiculo}
+  - {nome: InfoMoney, url: "https://www.infomoney.com.br/feed/", tipo: veiculo}
+  - {nome: Poder360, url: "https://www.poder360.com.br/feed/", tipo: veiculo}
+  - {nome: The Guardian, url: "https://www.theguardian.com/world/rss", tipo: veiculo}
+  - {nome: The Guardian, url: "https://www.theguardian.com/business/rss", tipo: veiculo}
+  - {nome: The Intercept, url: "https://www.intercept.com.br/feed/", tipo: veiculo}
+  - {nome: TechCrunch, url: "https://techcrunch.com/feed/", tipo: veiculo}
+  - {nome: The Verge, url: "https://www.theverge.com/rss/index.xml", tipo: veiculo}
+  - {nome: Engadget, url: "https://www.engadget.com/rss.xml", tipo: veiculo}
+  - {nome: G1, url: "https://g1.globo.com/rss/g1/", tipo: veiculo}
+  - {nome: G1, url: "https://g1.globo.com/rss/g1/economia/", tipo: veiculo}
+  - {nome: G1, url: "https://g1.globo.com/rss/g1/politica/", tipo: veiculo}
+  - {nome: CNN, url: "https://www.cnnbrasil.com.br/feed/", tipo: veiculo}
+  - {nome: Metrópoles, url: "https://www.metropoles.com/feed", tipo: veiculo}
+  - {nome: Terra, url: "https://www.terra.com.br/rss/", tipo: veiculo}
+  - {nome: Jornal da USP, url: "https://jornal.usp.br/feed/", tipo: veiculo}
+  - {nome: Not Journal, url: "https://notjournal.com.br/feed/", tipo: veiculo}
+  - {nome: Pipeline, url: "https://pipelinevalor.globo.com/rss/pipelinevalor/", tipo: pista}
+  # fontes primárias (dado ou fala atribuída, nunca pauta; servem de sinal)
+  - {nome: Banco Central, url: "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/notasImprensa", tipo: primaria}
+  - {nome: Banco Central, url: "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias", tipo: primaria}
+  - {nome: Fed, url: "https://www.federalreserve.gov/feeds/press_all.xml", tipo: primaria}
+  - {nome: Câmara, url: "https://www.camara.leg.br/noticias/rss/ultimas-noticias", tipo: primaria}
+  - {nome: Senado, url: "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS", tipo: primaria}
+  - {nome: Planalto, url: "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS", tipo: primaria}
+  - {nome: SEC, url: "https://www.sec.gov/news/pressreleases.rss", tipo: primaria}
+  - {nome: Casa Branca, url: "https://www.whitehouse.gov/news/feed/", tipo: primaria}
+  - {nome: Truth Social (Trump), url: "https://trumpstruth.org/feed", tipo: primaria}
+
+# Google Notícias: 1 busca por linha, janela de 2 h. Fonte primária sem RSS entra por "site:".
+google_noticias:
+  pt:  # hl=pt-BR
+    - 'aquisição OR "compra de" OR fusão'
+    - '"private equity" OR "fundo de investimento" compra'
+    - 'rodada OR "série A" OR "série B" OR aporte startup'
+    - 'IPO OR "abertura de capital" OR follow-on'
+    - '"fato relevante"'
+    - 'lucro trimestre OR balanço OR resultado'
+    - 'Copom OR Selic OR "Banco Central"'
+    - 'dólar OR Ibovespa OR inflação OR IPCA'
+    - '"inteligência artificial" OR OpenAI OR Nvidia'
+    - 'Fed OR Trump tarifa OR "Estados Unidos" economia'
+    - 'Congresso OR STF OR "governo Lula"'
+    - 'guerra OR cessar-fogo OR sanções OR OTAN OR ONU'
+    - 'China OR Rússia OR "Oriente Médio" acordo'
+    - 'imobiliário OR incorporadora OR aluguel OR FII'
+    - 'unicórnio OR startup demissões OR fundador'
+    - '"big tech" OR chips OR cibersegurança OR Apple OR Google'
+    - 'gestora OR "family office" OR previdência OR bilionário'
+    - 'Anvisa OR SUS OR vacina OR medicamento'
+    - 'Enem OR Sisu OR universidade OR MEC'
+    - 'SAF OR "compra de clube" OR transferência recorde'
+    - 'site:agenciadenoticias.ibge.gov.br'
+    - 'site:stf.jus.br'
+    - 'site:gov.br/cvm'
+    - 'site:gov.br/anvisa'
+    - 'site:gov.br/fazenda'
+  en:  # hl=en-US
+    - 'acquisition OR acquires OR merger billion'
+    - '"private equity" deal OR buyout'
+    - 'raises "Series A" OR "Series B" OR "Series C" OR funding'
+    - 'Brazil company OR Brazilian deal'
+    - 'site:cnbc.com'
+
+# Contas do X (via Apify, robô kaitoeasyapi já usado no Make 7040573). Só pista, nunca fonte.
+x:
+  contas: [leiatheinvestor, Polymarket, Kalshi]
+  a_cada_min: 15          # roda o X só a cada 15 min (custo); o resto roda a cada 5
+  max_itens: 40
+  teto_usd_mes: 15        # parou de buscar ao atingir; volta no mês seguinte
+  usd_por_item: 0.00014
+  usd_minimo_por_busca: 0.003   # estimativa conservadora do mínimo por chamada
+
+# Daily Journal (pista, como o X): últimas notícias pela API pública.
+daily_journal: {url: "https://dailyjournal.news/api/public/news", limite: 50}
+
+janela_horas: 18          # o que fica na fila
+lote_min: 30              # a cada 30 min sai um lote com as 10 melhores novas
+lote_tamanho: 10
+nota_minima_lote: 4       # se nada novo passar disso, não sai lote ("sem novidade")

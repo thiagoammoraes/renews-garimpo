@@ -1,0 +1,60 @@
+# renews · garimpo · regras de classificação (regex, sem acento, minúsculas; casam no título + resumo)
+
+# Lixo: some antes de pontuar. Exceção: se casar com "salva", fica (ex.: SAF, compra de clube).
+descarte:
+  esporte_placar: '\b(vence|venceu|empata|empatou|goleia|goleada|derrota|placar|gols?|escalacao|onde assistir|ao vivo|rodada do brasileirao|libertadores|sul-americana|classificacao do|tabela do|melhores momentos|beats|defeats|scores)\b'
+  celebridade: '\b(bbb|big brother|reality|a fazenda|famosa|famoso|celebridade|influenciadora|namorad[oa]|casamento de|separacao|ex-mulher|ex-marido|gravidez|look|tapete vermelho|novela|horoscopo|signo|kardashian)\b'
+  regional: '\b(pm prende|policia prende|preso em flagrante|homicidio|assassinad[oa]|esfaquead[oa]|baleado|acidente na br|acidente de transito|engavetamento|previsao do tempo|frente fria|alerta de chuva em|temporal em|incendio atinge casa|loteria|mega-sena|lotofacil|quina|resultado da mega)\b'
+  servico: '\b(cupom|desconto de|oferta do dia|black friday:|promocao|receita de|como fazer|passo a passo|quiz|teste:|veja fotos|fotos:|video:|podcast|newsletter|ao vivo:)\b'
+  opiniao: '^(opiniao|coluna|artigo|editorial|analise:|cronica)\b'
+  cotacao: '(stock price, news|analyst ratings|seasonal returns|price target|which stock is a better buy|\(\w+\) holdings|dividend (date|history)|acoes para comprar|carteira recomendada)'
+salva: '\b(saf|compra de clube|venda do clube|vende clube|patrocinio master|direitos de transmissao|recorde de transferencia|multa rescisoria)\b'
+
+# Editoria: a primeira que casar, na ordem abaixo (ângulo principal, roteiro seção 1).
+editorias:
+  - {id: startups, re: '\b(startups?|unicornio|rodada de (investimento|captacao)|nova rodada|levanta (r\$|us\$)|capta (r\$|us\$)|serie [abcde]|seed|pre-seed|venture capital|raises|series [abcde]|funding round|unicorn)\b'}
+  - {id: business_ma, re: '\b(aquisicao|adquire|adquiriu|compra (da|de|do)|comprar a|fusao|incorporacao de|oferta publica de aquisicao|opa\b|private equity|buyout|acquisition|acquires|acquired|merger|to buy|takeover|deal to)\b'}
+  - {id: business_ipo, re: '\b(ipo|abertura de capital|follow-on|listagem|estreia na bolsa|goes public)\b'}
+  - {id: business_resultado, re: '\b(lucro|prejuizo|receita liquida|ebitda|resultado do (primeiro|segundo|terceiro|quarto|\d)|trimestre|balanco|earnings|quarterly|revenue|guidance)\b'}
+  - {id: finance, re: '\b(copom|selic|juros|banco central|bc |ibovespa|dolar|cambio|inflacao|ipca|igp-m|credito|bancos?|cvm|tesouro direto|fed funds|treasur)\b'}
+  - {id: ia, re: '\b(inteligencia artificial|\bia\b|openai|chatgpt|anthropic|claude|gemini|llm|modelo de linguagem|nvidia|artificial intelligence|\bai\b)\b'}
+  - {id: geopolitica, re: '\b(guerra|cessar-fogo|sancoes|otan|onu|g7|g20|brics|ucrania|russia|israel|gaza|iran|iraniano|teera|china e eua|taiwan|cupula|war|ceasefire|sanctions|nato|kremlin|putin|zelensky)\b'}
+  - {id: eua, re: '\b(fed|federal reserve|trump|casa branca|white house|wall street|estados unidos|eua|tarifa|tariff|powell)\b'}
+  - {id: politica, re: '\b(congresso|camara dos deputados|senado|stf|lula|governo federal|ministro|ministra|eleicao|eleicoes|pec|projeto de lei|bolsonaro|tse|planalto|haddad)\b'}
+  - {id: realestate, re: '\b(imobiliari[oa]|incorporadora|aluguel|fii|fundos? imobiliarios?|minha casa minha vida|credito imobiliario|real estate)\b'}
+  - {id: wealth, re: '\b(gestora|patrimonio|private banking|previdencia|family office|bilionari[oa]|fortuna|heranca|wealth)\b'}
+  - {id: saude, re: '\b(anvisa|sus|vacina|medicamento|remedio|hospital|plano de saude|epidemia|dengue|cancer|fda|ministerio da saude)\b'}
+  - {id: educacao, re: '\b(enem|sisu|prouni|fies|universidade|mec|inep|escola|vestibular|ensino)\b'}
+  - {id: tech, re: '\b(apple|google|microsoft|meta platforms|zuckerberg|amazon|samsung|chips?|semicondutor|ciberseguranca|hacker|vazamento de dados|aplicativo|iphone|android|telecom|5g|big tech)\b'}
+  - {id: inovacao, re: '\b(inovacao|energia|eletrico|bateria|hidrogenio|solar|eolica|mobilidade|espacial|foguete|spacex)\b'}
+  - {id: esportes, re: '\b(clube|futebol|selecao|copa do mundo|olimpiad|transferencia|tecnico|saf)\b'}
+
+# Pontos (nota 0–10+). Mesma lógica do roteiro, seção 3.3, sem a parte de julgamento.
+pontos:
+  base: 3
+  editoria:
+    business_ma: 3      # +2 do roteiro (M&A/PE/VC) + prioridade editorial
+    startups: 3
+    business_ipo: 2
+    business_resultado: 1
+    finance: 1
+    ia: 1
+    eua: 1
+    geopolitica: 1
+    politica: 1
+  veiculo_da_lista: 1       # saiu em 1 dos 25
+  por_fonte_extra: 1        # cada fonte a mais no mesmo fato (até +3)
+  primaria: 1               # BCB, Fed, CVM, Câmara etc. citam o fato
+  pista_x: 3                # post do The Investor, Polymarket ou Kalshi
+  valor_bilhao: 1           # "bilhão/bilhões/billion" no título
+  so_pista: -1              # só Google Notícias de fora da lista, Daily Journal ou paywall
+
+# Urgente: vai para urgentes.json na hora (sinal para a varredura de breaking; a régua de 2 veículos não muda).
+urgente:
+  - '\b(copom (mantem|eleva|reduz|corta|sobe)|selic (sobe|cai|vai|fica)|banco central (eleva|reduz|corta|mantem))'
+  - '\b(fed (raises|cuts|holds|keeps|eleva|corta|mantem)|fomc statement|federal reserve (raises|cuts|holds))'
+  - '\bfato relevante\b'
+  - '\b(circuit breaker|bolsa despenca|dolar dispara)\b'
+  - '\b(morre|morreu|renuncia|renunciou|e preso|foi preso|afastad[oa] do cargo)\b.*\b(presidente|ministro|ceo|fundador|papa|rei|primeiro-ministro)\b'
+  - '\b(fora do ar|apagao|instabilidade no (pix|whatsapp|instagram))\b'
+fontes_urgentes: [Banco Central, Fed]   # tudo o que estas fontes publicarem
