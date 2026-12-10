@@ -5,11 +5,11 @@ As rodadas do Claude (grade e breaking) leem a lista pronta e ficam só com o qu
 
 ## O que ele lê
 - **RSS:** os veículos da seção 1 do roteiro que têm feed (Brazil Journal, NeoFeed, Startups, Bloomberg Línea, Forbes,
-  Exame, InvestNews, BBC, CNBC, InfoMoney, Poder360, The Guardian, The Intercept, TechCrunch, The Verge, Engadget, G1,
+  Exame, InvestNews, BBC, CNBC, InfoMoney, Poder360, The Intercept, TechCrunch, The Verge, Engadget, G1,
   CNN, Metrópoles, Terra, Jornal da USP, Not Journal) e fontes primárias (Banco Central, Fed, Câmara, Senado, Planalto,
   SEC, Casa Branca, Truth Social do Trump). Pipeline entra só como pista (paywall).
-- **Google Notícias:** 30 buscas pelas palavras-chave das editorias, janela de 2 h, mais IBGE, STF, CVM, Anvisa e Fazenda
-  por `site:`.
+- **Google Notícias:** 31 buscas pelas palavras-chave das editorias, janela de 2 h, mais IBGE, STF, CVM, Anvisa e Fazenda
+  por `site:`; The Guardian também por `site:` (o RSS dele bloqueia o GitHub).
 - **Daily Journal:** as 50 últimas (pista).
 - **X:** @leiatheinvestor, @Polymarket e @Kalshi pelo Apify (mesmo robô do Make 7040573), a cada 15 min, com teto de
   US$ 15/mês. Sem o segredo `APIFY_TOKEN`, o X fica de fora e o resto segue.

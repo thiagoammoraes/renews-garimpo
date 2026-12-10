@@ -54,8 +54,6 @@ rss:
   - {nome: CNBC, url: "https://www.cnbc.com/id/10000664/device/rss/rss.html", tipo: veiculo}
   - {nome: InfoMoney, url: "https://www.infomoney.com.br/feed/", tipo: veiculo}
   - {nome: Poder360, url: "https://www.poder360.com.br/feed/", tipo: veiculo}
-  - {nome: The Guardian, url: "https://www.theguardian.com/world/rss", tipo: veiculo}
-  - {nome: The Guardian, url: "https://www.theguardian.com/business/rss", tipo: veiculo}
   - {nome: The Intercept, url: "https://www.intercept.com.br/feed/", tipo: veiculo}
   - {nome: TechCrunch, url: "https://techcrunch.com/feed/", tipo: veiculo}
   - {nome: The Verge, url: "https://www.theverge.com/rss/index.xml", tipo: veiculo}
@@ -114,6 +112,7 @@ google_noticias:
     - 'raises "Series A" OR "Series B" OR "Series C" OR funding'
     - 'Brazil company OR Brazilian deal'
     - 'site:cnbc.com'
+    - 'site:theguardian.com'
 
 # Contas do X (via Apify, robô kaitoeasyapi já usado no Make 7040573). Só pista, nunca fonte.
 x:
