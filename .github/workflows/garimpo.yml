@@ -1,17 +1,20 @@
 name: garimpo
+# Cada execução fica ~5h40 no ar rodando o garimpo a cada 5 min (rodar.sh) e, no fim, dispara a próxima.
+# O agendamento abaixo é só reserva: se a corrente parar, ele a religa (o GitHub dispara quando consegue).
 on:
   schedule:
-    - cron: "2-59/5 * * * *"   
+    - cron: "2-59/5 * * * *"
   workflow_dispatch: {}
 concurrency:
   group: garimpo
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: write
 jobs:
   garimpo:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,17 +29,9 @@ jobs:
             git fetch -q --depth=1 origin dados
             git archive FETCH_HEAD | tar -x -C dados
           fi
-      - name: Garimpa
+      - name: Garimpa a cada 5 min e publica na branch dados
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           AVISO_URL: ${{ secrets.AVISO_URL }}
-        run: python garimpo.py dados
-      - name: Publica na branch dados (um commit só, sem histórico)
-        env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          cd dados
-          git init -q -b dados
-          git add -A
-          git -c user.name="renews-garimpo" -c user.email="renews-garimpo@users.noreply.github.com" commit -qm "garimpo $(date -u +%FT%TZ)"
-          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" dados
+        run: ./rodar.sh

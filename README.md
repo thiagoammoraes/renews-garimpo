@@ -31,6 +31,8 @@ As rodadas do Claude (grade e breaking) leem a lista pronta e ficam só com o qu
 | `urgentes.json` | urgentes das últimas 24 h, o mais novo primeiro |
 | `relatorio.json` | números da última rodada: lidas, novas, descartadas, erros por fonte, gasto do X |
 
+Rotina: cada execução fica ~5h40 no ar rodando a cada 5 min (`rodar.sh`) e dispara a próxima no fim; o agendamento do GitHub é só reserva (ele falha muito).
+
 Leitura: `https://raw.githubusercontent.com/<dono>/renews-garimpo/dados/fila.json` (cache de até 5 min).
 
 Cada item: `titulo`, `resumo`, `editoria`, `nota`, `urgente`, `sinais`, `publicado` (UTC) e `fontes`
