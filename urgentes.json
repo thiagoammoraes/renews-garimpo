@@ -1,0 +1,682 @@
+{
+ "gerado": "2026-12-12T16:40:05+00:00",
+ "itens": [
+  {
+   "id": "e18296337db1",
+   "titulo": "Copom mantém taxa básica de juros da economia em 13,75% ao ano",
+   "resumo": "",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Expressão Rondônia",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnJoVUJHTmp6aUNUQWpOT2FaZ1lOM3hrSkJ0emVhMmlVZi1mbm00bWF4SkdCbEFISVJXVWRsSnNfd01RMHNXQmhsOEdYQjdROUtZVWJndkstNmlBdUJlTkR2cUZSZkZRaHVPcGNWUF90ZWNOcHJ5ekE1SE9vX2IxNTgxd3YwLXk3cUdBdHJSU1lnQ1BzemJnb3Rn?oc=5",
+     "publicado": "2026-12-12T16:30:07+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T16:30:07+00:00",
+   "sinalizado": "2026-12-12T16:35:05+00:00"
+  },
+  {
+   "id": "905b2abd3bc3",
+   "titulo": "Aos 92 anos, morre fundador de fabricante de tintas de R$ 620,7 milhões em SC",
+   "resumo": "Jayme Zanatta criou a indústria de Içara com os quatro filhos em 1993",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 4,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "Exame",
+     "tipo": "veiculo",
+     "url": "https://exame.com/negocios/aos-92-anos-morre-fundador-de-fabricante-de-tintas-de-r-6207-milhoes-em-sc/",
+     "publicado": "2026-12-12T12:30:46+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T12:30:46+00:00",
+   "sinalizado": "2026-12-12T15:35:05+00:00"
+  },
+  {
+   "id": "cf9508bc1ca2",
+   "titulo": "Governo belga colapsa; premiê De Wever renuncia em meio a disputa sobre orçamento",
+   "resumo": "O primeiro-ministro da Bélgica, Bart De Wever, renunciou ao cargo, informou o Palácio Real ...",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 5,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://www.terra.com.br/noticias/mundo/governo-belga-colapsa-premie-de-wever-renuncia-em-meio-a-disputa-sobre-orcamento,1d8235b6322e0a176c61d15222d7f944k7yxjp4o.html",
+     "publicado": "2026-12-12T15:04:52+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T15:04:52+00:00",
+   "sinalizado": "2026-12-12T15:10:05+00:00"
+  },
+  {
+   "id": "0f7bdf5cb9d5",
+   "titulo": "Primeiro-ministro da Bélgica renuncia e aprofunda crise política no país",
+   "resumo": "Primeiro-ministro da Bélgica, Bart De Wever, renuncia ao cargo. Denis Balibouse/Reuters O primeiro-ministro da Bélgica, Bart De Wever, renunciou ao cargo neste sábado (12), após divergências entre os cinco partidos que formam seu governo sobre o orçamento de 2027. A decisão agrav",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 5,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/12/primeiro-ministro-da-belgica-renuncia-e-aprofunda-crise-politica-no-pais.ghtml",
+     "publicado": "2026-12-12T14:54:42+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T14:54:42+00:00",
+   "sinalizado": "2026-12-12T15:00:05+00:00"
+  },
+  {
+   "id": "621562e0c7c2",
+   "titulo": "Ciclista morre ao ser atropelado na Ângelo Rena em Presidente Prudente",
+   "resumo": "Ciclista chegou a ser socorrido, mas não resistiu aos ferimentos Arquivo pessoal Um homem de 65 anos morreu após ser atropelado enquanto andava de bicicleta pela Rodovia Ângelo Renna (PSP-476), na saída de Presidente Prudente (SP). Segundo apurado pelo g1, a vítima foi atingida p",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 4,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/ciclista-morre-ao-ser-atropelado-na-angelo-rena-em-presidente-prudente.ghtml",
+     "publicado": "2026-12-12T13:08:39+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T13:08:39+00:00",
+   "sinalizado": "2026-12-12T13:15:05+00:00"
+  },
+  {
+   "id": "7c35a2c006e2",
+   "titulo": "Mater Dei (MATD3) cancela 3,4 mi de ações em tesouraria",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista",
+    "2_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Visno Invest",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMG5NbmF2OUc3aF9NYW5jbGtQc3RWR0k5Wks4bnIyMDFYQjM2ajVIeC1yVzFiQTN0X3hsdXNKS1Y4WkNwSXYzSnR6MkVmaEVSMGF5cDdyT3ZFQk01Vk1yWVNOeEVqdV9SRVlzemVLa0hSNlFPOHZGLUZrVTh4dVBlQTlPcEdhTzRBM1V4U0g5bDBoczl4?oc=5",
+     "publicado": "2026-12-12T02:30:24+00:00"
+    },
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZXhaLWFqejU4LUJTd1FWZGNpelcxRjYxSmM1WWU5TllqWDM3TGFaMTdYelV6WHA1c0J4OG85ZzZZU2V1dTNFMkNfTUFVS1E5ZnByYy1qUzFrcFYtUzlRdWtBcmhGNVl4SXZsck96emd3c3U0bGVLaWlQdTJCMWdudkRlREl0Mm4wZlV4TDdjNFJSYTFhWWhyN0RXQ2dic0NmdExDeHBlTXVSWHlwdG5ycnhJeWhqRUlMaXlfenlsbVFSRnpZ?oc=5",
+     "publicado": "2026-12-12T10:31:40+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T02:30:24+00:00",
+   "sinalizado": "2026-12-12T11:15:05+00:00"
+  },
+  {
+   "id": "632f5e35dc2f",
+   "titulo": "Banco Central mantém Selic em 13,75% ao ano pela segunda vez",
+   "resumo": "Copom manteve a taxa básica de juros e elevou a projeção de inflação para 2027 para 5,1%, acima da meta de 3%.",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 4,
+   "urgente": true,
+   "sinais": [
+    "so_pista",
+    "2_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-12/banco-central-mantem-selic-em-1375-ao-ano-pela-segunda-vez",
+     "publicado": "2026-12-12T03:30:55+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/banco-central-mantem-selic-em-1375-ao-ano-pela-segunda-vez"
+    },
+    {
+     "fonte": "Contadores.cnt.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSDhkWFBTS0R3bm5lOFJ4VVBlZDctd010bEVDMm41bjFyYnJRSTdOWk9uRzJqTHpVY2tZYzdWTWZDYWM5dHpKRlQzcDVDUVdITFF5OERubm4tT3ktNW44bm0tcE11Z3JTenRsUk9RcDVOYUtuR3NYdzNJVmZqNzhJaDNCdk9aalJEZC1LN0tMbkd1WWt6by1MeEJ3ZkZMT1FJNC10alRucXI2TldqSlFFcnNfYjVtZmR2OElzTU9BeENQVG85UktoUGZRbWxXRkxGbVNPZzRhcm95LUpteU4wTWdjVjM2Ri1TOFFxWWxqYmRLWHFDSEhMLVRCZ3NISncwRmtz?oc=5",
+     "publicado": "2026-12-11T11:31:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T11:31:00+00:00",
+   "sinalizado": "2026-12-12T03:40:06+00:00"
+  },
+  {
+   "id": "88f96afca2d8",
+   "titulo": "Selic fica em 13,75%; o que muda para quem investe em renda fixa?",
+   "resumo": "",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Times Brasil | CNBC",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTm5NOHI4Qkxpek5rUTF0bjRBZmRNY3E4YXJZZ2F2M1FDbnF4ZFE1YUZsaFppOEUyRmVnQ3Q0VWVZQUV5QnVEQWZVRmFKbnpuTjhuQldBZFk5c0k3T29mUE9DdVFYUTlQOGxlTmdPVWtvMFB1M3p6NDQwcExFOWdFUDQxNFRFMlREdDJvZ0hWUmdyNXZROEF0WVRSRTBCY083UXhIZjduLXZuUXYtT0hEWHd2Y0Z6LUk?oc=5",
+     "publicado": "2026-12-12T02:59:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T02:59:00+00:00",
+   "sinalizado": "2026-12-12T03:05:05+00:00"
+  },
+  {
+   "id": "2dfa4363a5cf",
+   "titulo": "Fed Raises Rates as Dollar Extends Streak and AI Risks Pressure Markets",
+   "resumo": "",
+   "editoria": "startups",
+   "tema": "startups",
+   "nota": 5,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "www.tokenpost.com",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hWEdLZkpfMW54aGlXcEkzeGJrZG5idGd5Y2NVdHI1QlVzcmVRSFpVUU5pS0cwTC16OVhmOHU3ZEhQXzcyWUdrQW8yZElPZ1FVZHhYcGktNWhudw?oc=5",
+     "publicado": "2026-12-12T02:03:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T02:03:00+00:00",
+   "sinalizado": "2026-12-12T02:35:05+00:00"
+  },
+  {
+   "id": "0e91800c0296",
+   "titulo": "Raízen terá cerca de R$ 40 bilhões em nova dívida segundo plano de recuperação extrajudicial",
+   "resumo": "Empresa e subsidiária Raízen Energia terão R$ 13,7 bilhões em dívida em moeda brasileira e US$ 4,7 bilhões na americana",
+   "editoria": "inovacao",
+   "tema": "inovacao",
+   "nota": 6,
+   "urgente": true,
+   "sinais": [
+    "veiculo",
+    "2_fontes",
+    "bilhao"
+   ],
+   "fontes": [
+    {
+     "fonte": "InvestNews",
+     "tipo": "veiculo",
+     "url": "https://investnews.com.br/negocios/raizen-vai-emitir-r-16-bilhoes-divida/",
+     "publicado": "2026-12-11T23:27:12+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-12/raizen-tera-cerca-de-r-40-bilhoes-em-nova-divida-apos-plano-de-recuperacao",
+     "publicado": "2026-12-12T00:01:33+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/raizen-tera-cerca-de-r-40-bilhoes-em-nova-divida-apos-plano-de-recuperacao"
+    }
+   ],
+   "publicado": "2026-12-11T23:27:12+00:00",
+   "sinalizado": "2026-12-12T00:10:05+00:00"
+  },
+  {
+   "id": "057a918b1680",
+   "titulo": "Telefone da Segurança de Itajaí fica fora do ar na segunda (14); use o WhatsApp",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Visor Notícias",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0N0T2VSd2phZFBsRnZXR0pTeXlmUHo5d3I3UEhYTjZReEJVNllEODE1WVkwMEtXSmhTNTIzcDVwWnBhWDJsOGV1UklYaGtaLTVPZUMtN2o5b29IMVpTZVdPQjVvRU1XZEpoaHFUV1I2cnQwUm90Y2dfOGtOUzhiR29NYklhUQ?oc=5",
+     "publicado": "2026-12-11T22:26:04+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T22:26:04+00:00",
+   "sinalizado": "2026-12-11T23:55:05+00:00"
+  },
+  {
+   "id": "09cccfe99d5f",
+   "titulo": "Fato relevante Riza: CRI aciona Fundo de Reserva após arresto",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2NPM3BBZjlqVlV5XzQ0d3dfRHdacXFDazdyZ0JxUGVwS1NEdmFDZnBnOVUzanBuYU5SYzhad08wNmZvVzhGTW0wLXJqRmZxVVdtZHpkcUdiSnhUT3BFSGNRbzBNWE5JeUFVY1gxMldWZGhHRVBZVzFwdTNyc3M4TjVNREZsc3FnWlVwSnExMTItU2Nsc3R2X1JoM0J3VkFwdFlYNFlnLVJGS1U?oc=5",
+     "publicado": "2026-12-11T23:02:15+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T23:02:15+00:00",
+   "sinalizado": "2026-12-11T23:35:05+00:00"
+  },
+  {
+   "id": "747760328629",
+   "titulo": "Fato relevante Oncoclínicas: fundos pedem assembleia e mercado aguarda pauta",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0RvS1o3dUxVWjBaY1ZQQm9SeF9lS3pGaThWUHlSa2hqZHhDcy1jamd2cW1Cc0FSTFV0aXI4dzdaN1FpZ3lVVlFWSTFTSkFOTmdVYVR2TjZON2lVS2FmdDg2WFR2dVo2Ukh6MXp0WERmdW5rNmVJNWdoNG40LTBsU0ljTzFqa1ZDV0hESVJfY3hMRkw3dG51d2tJT1hrZl9QQXpTSWRMS3BYZENiR2dKRHVJbnZQcTFyaExtWlVSVQ?oc=5",
+     "publicado": "2026-12-11T22:49:23+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T22:49:23+00:00",
+   "sinalizado": "2026-12-11T23:35:05+00:00"
+  },
+  {
+   "id": "23d5e27d16c0",
+   "titulo": "Fato relevante Patria Renda Urbana: o campus que passa a gerar receita",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM0phRXdIQkNtdEdqVFNxdm45X3g5cHk5OGt6TmVKdDMwMFlrMFllZGFyTXBqY2FFWFA3X1VZYlBtb2dia0xBeWhDeTFLNldaMTdYclN3WFhaRUg4SXN5WEdmSkZhNXFtbmV2dF9DZ2JpbGJXdzhOVmN6dHBLdHJFZmlwQ09Pc1FGY3BDX25VbFd4b2RYOVFsbTFsYnZYQWpIRUxFZkVYeHZqSnVGTzZCcVdOR2xNdE0?oc=5",
+     "publicado": "2026-12-11T22:32:46+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T22:32:46+00:00",
+   "sinalizado": "2026-12-11T23:35:05+00:00"
+  },
+  {
+   "id": "a80acdd72cc4",
+   "titulo": "Fato relevante Opea Securitizadora: vencimento de debêntures é adiado automaticamente",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMnNJTmRzbjhSeVdjYm52VHhsT0hkN1B5LXRjQUowMG54U05qaldPdGx3dFlvNHIyd2o5YThXbjhnUTlBX1N1T0RzSE1PME1xMlJSTmk2Vkl5VUFCYlc4Qi1kMW5BekEzMjlNWVBOZGJHdGdvY290VnM4aHIzSE5UY1JsVkhkNzRTTDV1OFVKY1daMExmUU5GUFNXY3RPTWlfOGpyRXphS2JmRWw5cDBlOHFhM19CY3BhYzZNbmJFbWRabVJyWTRmbk5HYw?oc=5",
+     "publicado": "2026-12-11T21:47:18+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T21:47:18+00:00",
+   "sinalizado": "2026-12-11T23:15:05+00:00"
+  },
+  {
+   "id": "13a762f78a81",
+   "titulo": "Ibovespa cai 0,6% com pressão fiscal e Banco do Brasil; dólar dispara a R$ 5,65",
+   "resumo": "",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Times Brasil | CNBC",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU0JhdEp5N1ZYc2habFBSVm1HQ1dnTHlQZ25sOHlkN05ScHJNTF9EQTRYa3pOZjAwYk9xcVVlNkt1ZnV6c2paNkNxem16N21WZ2czSy1xb202elFnVVZ4bWJfN2U2VFY4a0xsSnZib045aEpqbEZLSVA2VVdGano2S1lZQWNTV3NfRWxUYWJRQ3lhMTNXOFhIZ2xaMF8zald6V0E?oc=5",
+     "publicado": "2026-12-11T21:59:22+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T21:59:22+00:00",
+   "sinalizado": "2026-12-11T23:10:05+00:00"
+  },
+  {
+   "id": "134329210fc1",
+   "titulo": "Fato relevante Província: o que a amortização extraordinária do CRI muda",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQUc1QTF4N2JDSm9mUnl0ckw3VTFVXzNsdzhoMy1uQ2h5dml1RF9PMGFDZk1lRWFCTFJtcWZmbWlIV0lXOXlPbEtPNXdIQUpvMHNJS014UVE2aFlWRUJneWRyWkFXcVlpay1sWlJBNU56VUtyVGVYN05pMDhNUjRpZG91cGhmblJqNUh6MDJ6UVphck82bnJka3lENDF4MDV3MzNJYXFvTS1HRFFSNDMwRmRwcVJ0V1B1SFE?oc=5",
+     "publicado": "2026-12-11T22:04:12+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T22:04:12+00:00",
+   "sinalizado": "2026-12-11T23:10:05+00:00"
+  },
+  {
+   "id": "304736255d53",
+   "titulo": "Fato relevante Le Biscuit: plano atualizado vai à assembleia de credores",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZXRXaG1XcFFrYnRUekh4T0VVb0ZZSFg1dTBrZjB4bWs4VWlmX1pGdU5QUEsxd3p3dk95Q2pGYlRtTUZua0dwanBRMlV3bmtwaEhqQW1zemRkN0FwYkJlX1UxLW02bVIwZElDYklqMk1FMGc2OHVlS3BwZ3RaR3dnNjdBTVVETmRnRU1ocnQ5NVI1SFRab0JDdlNNZUhJYmt2amVvcDJGa2pGaER6cHo0R0kzVzNNbnNISEE?oc=5",
+     "publicado": "2026-12-11T22:33:42+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T22:33:42+00:00",
+   "sinalizado": "2026-12-11T22:45:06+00:00"
+  },
+  {
+   "id": "864abaaf2961",
+   "titulo": "Kepler Weber (KEPL3) rejeita oferta parcial por até 61,3 mi de ações",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista",
+    "2_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Visno Invest",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVFnNXpaMGxPbFlDbUZTcVhpaXpXb1lmbVh2LVphcF9EZVJqZjRJRVpPc0Y3WW1RSFo5a2Ywb0JSanBUZnZNcHZ5MWRhTXlZQUtSSzMxbHRWNTdSYmFGRDNKcER5MHZYRHp3SVJ1VlRHSG8wUms0WW14VVZleTI5bzhRN3ZpLWtVZmxkSGt1RmsxOGplbndyNHpaai1XN3c3Ti1Campn?oc=5",
+     "publicado": "2026-12-11T21:34:18+00:00"
+    },
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLWxCWjF4eFFmLUVJYkJXbEgxaVpoeF9nZUptdUNHLXlQcnBlWS1OeHBXUFRkNUN1blM2UDRJUGNZWkYweThBQWVwYUMyTFFpSmUyUm45RURiQlozT3BYam8zWEtyczlsZU5pUGMtU2w0RGZrSnlZaGtzbU9nTUJSeG1kUm81RjdQX2Nvb1dkQ1pjRzFJUThpcnM2YmFxd1Q5MjllOFRfcmlNeUs2UVlVNzVBT3RTNTZzSDVic2xBcTBsQQ?oc=5",
+     "publicado": "2026-12-11T22:00:58+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T21:34:18+00:00",
+   "sinalizado": "2026-12-11T22:35:05+00:00"
+  },
+  {
+   "id": "5cb01af6d90c",
+   "titulo": "Fato relevante Cemig (CMIG4): para onde vai o caixa da companhia até",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ1hHNGhPMzFpR0lOX0Y5SXc0VGNLVEEyMmpUOUd5Vjg2SmttRkMwSFFSRWJTLVNaRkx1NnR3S3RObXZsWGJOWFRYRmY3ZXFVRnVGSUpqVGJWU2xEWHZzelVZbjBXcWM0MjBYRllqR2RfWU5CRmpGd01qS1dBcGprQW12U2tEbjk0WTZpYnZMcjd1VEUzRl9fSkpnUF9ZVDFfaW94VXhmX1FNUkhmTlM4bFZB?oc=5",
+     "publicado": "2026-12-11T22:16:27+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T22:16:27+00:00",
+   "sinalizado": "2026-12-11T22:35:05+00:00"
+  },
+  {
+   "id": "3785138d802c",
+   "titulo": "Fato relevante Alliança: quem assume o comando interino",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPamVoaWd1eGdkMjlvTlpqdGswaFpzczE3bENfZk1fQms1M1gzZDJWOWJOMDM1X1ZuREs2QTFVZHJiUTJmbE0zdkYxRGNuVTRLWEZVdGlNZ0hpWUlyTGJOaE5hXzgyOUxuS013ZTJCNDJZbUJXdTM4TUpYZkd4cTJVbUJ6MTREeENfa0ZITmtoVFFMb0hveXFDTklDTW1ITTloYzY4?oc=5",
+     "publicado": "2026-12-11T21:49:03+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T21:49:03+00:00",
+   "sinalizado": "2026-12-11T22:35:05+00:00"
+  },
+  {
+   "id": "a935c0f44fea",
+   "titulo": "Fato relevante ICDI: o que a chegada de um formador de mercado muda nas cotas",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "ativovirtual.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbDdjT1NDTzB1T3h2aXpNY3JFZWdxaTVHNzRNQndJc0Y1bjFudEIxQUJZTFVmQUVFLVFqNlQ0VXVOZkVHTkhpNWxNYTViSW9PWjV6emd5NUZLUW5Ma1Z5MklpMGd2dzlDRnJMUUNnMEs0dnVwRTV0RnhsQlVUZ29jY3hOdG1OcWhIS0dmQmNoanVoaThwSFhjUzF4Ym95SGREclgwRkRXdVJZQ2RBMGtDcExRX29Ra0NuaGNPejM1RGw?oc=5",
+     "publicado": "2026-12-11T21:46:06+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T21:46:06+00:00",
+   "sinalizado": "2026-12-11T22:35:05+00:00"
+  },
+  {
+   "id": "b5aee972c3a2",
+   "titulo": "Jensen Huang anuncia renúncia como CEO da Nvidia após crise",
+   "resumo": "",
+   "editoria": "ia",
+   "tema": "ia",
+   "nota": 6,
+   "urgente": true,
+   "sinais": [
+    "veiculo",
+    "2_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHNuTmxZWkpBZlJTSzFrR1RuTzRYM2E1ZEc3NmwwWXg2LUFxZWRsWmFJQWU2T3RjMkt4RlcxM3BreWN0UmpWM2dxTEF3V2N1M0laLU5reER1REFqWGdmQXNIVFBvVTRPWU54NmJ3SG10aFhULXdHRk5Ga29HckpqTTNBSDFGWkZGdDd0OEdYVXl6NXk2MVpQX1lWMGNBSUFwLWZ2N2ZjNHoydGhxQW5OVWdB?oc=5",
+     "publicado": "2026-12-11T19:02:49+00:00"
+    },
+    {
+     "fonte": "Times Brasil | CNBC",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRlhGVnA2dzVzbUMxakdsaWkzTFk4MGVCdW9tRWxMNEttWURZX2pYVDBXVFAwaTM1MGtXVm9uRUFDeWFONDV3RTdRUzhrWFNLdnF2SkxQUTBBSU9tNWJ6UXAzRjFISi1yYlJKcGlEeGZ0eWstTU9qYUM2SGZHclhKVWlxbXlKaGRXNGNTelRLVTRHcFZpR3djbVVrcHFqa09jX1dDNEM0OEREWDFqRVZEMnp5a01yTDc3Sm5NMktnckVVdw?oc=5",
+     "publicado": "2026-12-11T17:30:29+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T17:30:29+00:00",
+   "sinalizado": "2026-12-11T20:40:05+00:00"
+  },
+  {
+   "id": "1ddf8517bdfc",
+   "titulo": "Fed Raises Rates by Quarter Point, Adding to Costs for San Francisco Housing Developers",
+   "resumo": "",
+   "editoria": "startups",
+   "tema": "startups",
+   "nota": 5,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Wisevoter",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTmJVejE4cWZmdlJGbjNpeUF1MVZkRVJMZUF4NXVmM3ctTWFkMUlJSjNHTXRDbTdPRUstUnRjNkVMMm1rX1Z6UXJxdzZVNkZldGFsbXZKMXA2NjVCOC1mcW1aZ3VXdFpjNy1KLXZra1EyYTFxLVd4SmsyUE5ZNnlwM1dXSjVLMkJYeWNubG5ia2dQN0ZkVzVuUU04bDBud0NyYXFjUHRZWEs?oc=5",
+     "publicado": "2026-12-11T20:28:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T20:28:00+00:00",
+   "sinalizado": "2026-12-11T20:35:05+00:00"
+  },
+  {
+   "id": "d9670d279797",
+   "titulo": "Dia de tensão nas bolsas: Banco do Brasil despenca, Nvidia afunda em Wall Street e dólar dispara",
+   "resumo": "",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Mais Goiás",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXB4elp4ME9JUlZJd0Z3NE1kYldsUWpCNl9ZUktSWWp3RXVhRU9PRzR0QU1WZmNtdDBCSUlhSmRZUDlzc1VVbXA0d213eHVaVExmVVA5a0V4RTNVdGNURms5ZGNmUE5nMi1mZnpZRUFwekpIemdVOTZicjNNYnBTUnM2VzRheXN3M2dOcFEyQlVzd19sWldFRGlsVEk5ZzFRakxvQXZXUUVOMTduQzR6SWZIa0hIVmhBUi1TTC1OU3hBOEhZUFpXX2FVS0tTaEJjeEE?oc=5",
+     "publicado": "2026-12-11T18:53:44+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T18:53:44+00:00",
+   "sinalizado": "2026-12-11T20:35:05+00:00"
+  },
+  {
+   "id": "0772666f40bc",
+   "titulo": "Augusto Lima, ex-CEO do Banco Master, é internado em Brasília após mal-estar",
+   "resumo": "Augusto Lima foi preso em uma nova fase da Operação Compliance Zero Reprodução O empresário e ex-CEO do Banco Master Augusto Lima foi levado a um hospital particular de Brasília na tarde de quinta-feira (10) – e permanecia internado até a tarde desta sexta (11). Segundo apuração ",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 5,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/augusto-lima-ex-ceo-do-banco-master-e-internado-em-brasilia-apos-mal-estar.ghtml",
+     "publicado": "2026-12-11T20:25:32+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T20:25:32+00:00",
+   "sinalizado": "2026-12-11T20:30:05+00:00"
+  },
+  {
+   "id": "6b20346e77b6",
+   "titulo": "Após renúncia de Jensen Huang, Trump defende Tim Cook como novo CEO da Nvidia",
+   "resumo": "",
+   "editoria": "ia",
+   "tema": "ia",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Times Brasil | CNBC",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRlhGVnA2dzVzbUMxakdsaWkzTFk4MGVCdW9tRWxMNEttWURZX2pYVDBXVFAwaTM1MGtXVm9uRUFDeWFONDV3RTdRUzhrWFNLdnF2SkxQUTBBSU9tNWJ6UXAzRjFISi1yYlJKcGlEeGZ0eWstTU9qYUM2SGZHclhKVWlxbXlKaGRXNGNTelRLVTRHcFZpR3djbVVrcHFqa09jX1dDNEM0OEREWDFqRVZEMnp5a01yTDc3Sm5NMktnckVVdw?oc=5",
+     "publicado": "2026-12-11T17:30:29+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T17:30:29+00:00",
+   "sinalizado": "2026-12-11T18:15:05+00:00"
+  },
+  {
+   "id": "52b8d89492d1",
+   "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
+   "resumo": "O Banco Central (BC) informa que, a partir da divulgação das 9h30 do dia 15 de dezembro, as Estatísticas de Pagamento por Atividade Econômica (EPAE) passarão a contemplar não apenas as transações realizadas por meio do Pix, mas também as operações liquidadas via Transferência Ele",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 4,
+   "urgente": true,
+   "sinais": [
+    "so_pista",
+    "primaria"
+   ],
+   "fontes": [
+    {
+     "fonte": "Banco Central",
+     "tipo": "primaria",
+     "url": "https://www.bcb.gov.br//detalhenoticia/21356/nota",
+     "publicado": "2026-12-11T18:00:24+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T18:00:24+00:00",
+   "sinalizado": "2026-12-11T18:05:05+00:00"
+  },
+  {
+   "id": "20e6b9a877c4",
+   "titulo": "Dólar dispara e chega a R$5,65 em meio a insatisfação com pacote fiscal e pressão externa Por Reuters",
+   "resumo": "",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU01nTklLZkxxTXZzRWQ3MXNPaUlvWkNKQzJuT0ZkWjdXMTRwNV93UzdIdGFjeWpZREJ6QTVWR0pYRDBYYTFpdHBFVXlxaXNXbXlUblBwQVQyVkZUbFlXR2tFYWlUN2Uzd3N2MEtwMlhfUUtUSC1lVkhDeVp0QUszZE5hVnpIV0NhVmszQzZHLWRpM0VaWnpnZVFtTnN1MTBwT29r?oc=5",
+     "publicado": "2026-12-11T15:45:14+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T15:45:14+00:00",
+   "sinalizado": "2026-12-11T17:05:06+00:00"
+  }
+ ]
+}

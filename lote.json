@@ -1,0 +1,476 @@
+{
+ "gerado": "2026-12-12T16:25:05+00:00",
+ "gerado_brt": "12/12 13:25",
+ "candidatas": 81,
+ "itens": [
+  {
+   "id": "4a21248af058",
+   "titulo": "China convoca GM e outras montadoras e reage a plano dos EUA contra carros conectados",
+   "resumo": "Em reação, o Ministério do Comércio chinês convocou a General Motors (GM) e outras montadoras americanas para discutir os desdobramentos da iniciativa e alertou as empresas a não adotarem medidas que prejudiquem as relações comerciais entre os dois países. The post China convoca ",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 11,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "5_fontes",
+    "pista_x"
+   ],
+   "fontes": [
+    {
+     "fonte": "InfoMoney",
+     "tipo": "veiculo",
+     "url": "https://www.infomoney.com.br/mercados/china-convoca-gm-e-outras-montadoras-e-reage-a-plano-dos-eua-contra-carros-conectados/",
+     "publicado": "2026-12-12T13:18:37+00:00"
+    },
+    {
+     "fonte": "InvestNews",
+     "tipo": "veiculo",
+     "url": "https://investnews.com.br/economia/china-convoca-gm-crise-eua/",
+     "publicado": "2026-12-12T15:08:32+00:00"
+    },
+    {
+     "fonte": "Forbes",
+     "tipo": "veiculo",
+     "url": "https://forbes.com.br/forbes-life/forbes-motors/2026/12/china-convoca-gm-e-outras-montadoras-dos-eua-por-projeto-de-lei-sobre-seguranca-de-veiculos-conectados/",
+     "publicado": "2026-12-12T16:06:12+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-12/china-convoca-gm-e-outras-montadoras-contra-lei-dos-eua-sobre-carros-conectados",
+     "publicado": "2026-12-12T13:32:27+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/china-convoca-gm-e-outras-montadoras-contra-lei-dos-eua-sobre-carros-conectados"
+    },
+    {
+     "fonte": "X @leiatheinvestor",
+     "tipo": "pista_x",
+     "url": "https://x.com/leiatheinvestor/status/2131766077805711783",
+     "publicado": "2026-12-12T15:00:13+00:00",
+     "engajamento": 9
+    }
+   ],
+   "publicado": "2026-12-12T13:18:37+00:00"
+  },
+  {
+   "id": "57ef5473acdf",
+   "titulo": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14)",
+   "resumo": "Presidente anunciou envio da proposta durante live com o deputado federal André Janones (Rede-MG)",
+   "editoria": "politica",
+   "tema": "politica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "8_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/",
+     "publicado": "2026-12-12T14:59:21+00:00"
+    },
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://www.metropoles.com/brasil/lula-diz-que-enviara-projeto-ao-congresso-contra-supersalarios-na-segunda",
+     "publicado": "2026-12-12T15:01:03+00:00"
+    },
+    {
+     "fonte": "InfoMoney",
+     "tipo": "veiculo",
+     "url": "https://www.infomoney.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-ao-congresso-na-segunda-feira/",
+     "publicado": "2026-12-12T15:40:39+00:00"
+    },
+    {
+     "fonte": "Poder360",
+     "tipo": "veiculo",
+     "url": "https://www.poder360.com.br/poder-governo/lula-diz-que-enviara-na-2a-ao-congresso-projeto-sobre-supersalarios/",
+     "publicado": "2026-12-12T16:23:11+00:00"
+    },
+    {
+     "fonte": "O GLOBO",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa1JLdGZhYlFOZHJNM3R1d2F1VnZnYmpETmRzX0pSR3E5M3Q2aWR6R3lON3NTWUNvWnllb1FWZVl1NmQ0aHhubURJc1hGYVRlQ3VBVlNyUmJVOVVabGdQQnJoM2RIS2JtV2NyR3c5WHlidEwwOVZRbTg0RFRrandTbloyS3FQRXpZM0p3V2ZuUkZHdjNKQWJOUGdVVjQwdXJ3SjlPX0hpcDdrajdXOHlMVnJlM1gzN2ZXNkd5M3M2WXVvR2vSAdIBQVVfeXFMT2Ryb0d0ajgtR19MM08xTkFOaUU3cEEzM1NtTE9uZFlQSHljb09PRDBPRllQVTZvbE80QXlxTUplTTEzTUEyXzkwaFJkcjl1bnAtaXBUMENoQ0lFU2NvN2JDY0hGanJTV2lmZ28wRFZxMUpTVWJ6UnZpd0lrSUFKOGtEcmhLZU9fWVdjcEg5bmhEWDZfVHJpeFNSdEdNR3A5S1phQTcyOUtmYkJ2SmlsaDhJRGNEUWFLNWhWdlpyVjlvR0MtekxLanBhU1FyTmRGSVJ3?oc=5",
+     "publicado": "2026-12-12T15:01:13+00:00"
+    },
+    {
+     "fonte": "SBT News",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc05xWkpqeXJ5ZFJ3X016VWRCVHFJaHhhaE9GV1RocW5IVW4xYm1HcGRPMkp0dzNhVzNnRGVBV0tlZ0VWWFFoanlFMEo3ZkRFSW1WM0MwSm1FQUpPc05oV2x1by1sbHRBVEwzbU1VSUN0QU0xWV9wdFBUWFFIMmZBMHJmVTdqaERCM0xYRlg5WEhHX2VIR3VvbFU0a3NOY3N3Uko3eUZNcnEwN2JyRzhIcnZwZ2I5S0Np?oc=5",
+     "publicado": "2026-12-12T15:18:23+00:00"
+    },
+    {
+     "fonte": "SpaceMoney",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80Nk5FbHBqVko1QTQwLWRyeXpWanplS0IxVW1WLWZJU2Rkc05YcWdaS2c2aUhZMGY1NDZ6SUltNjFqQ3h3RWVLZ1VLUzdIaWFVd2NOUWoyNWVMcU9vMzRCYzBwTHVKWVAxNEJNbDQxWHkzVlJZaC0zbU9TdndQZw?oc=5",
+     "publicado": "2026-12-12T15:26:00+00:00"
+    },
+    {
+     "fonte": "MundoBA",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWktfYW5KXzlxMkMydEJtX1gwc2E4RzAtVTRIdzdLT3hicEwzOXhWa1RpekdEZHVicTlETHlhT004cmxPa05nQndZRUN6eWw1YjB2X1lkX2htcXNRNFRjRHNMcy1yZWJ6NXN6MHFFalNReC1sRHZSUWh6cFdPazFpWjczeWpuNW95X3NuMEVoUFVQV09NMUhSMmV1WTl2STRGYjBoNkxJUWVOTVN2YmRxUGxwN2QtdEE?oc=5",
+     "publicado": "2026-12-12T15:30:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T14:59:21+00:00"
+  },
+  {
+   "id": "4688bf9e5a89",
+   "titulo": "Feirão Casa Paulista oferece subsídios para compra do primeiro imóvel em Guarulhos e outras 24 cidades de SP",
+   "resumo": "",
+   "editoria": "business",
+   "tema": "business_ma",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "so_pista",
+    "4_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Click Guarulhos",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ2R5OE5id2Z5N1BZWmpVVm5qLWRiTklNeTQxTTdsV3F5Szh5SHlZc2xNeGpXd1Uyc3ItdWNOV3V3WGF2dnlja1pKdFRGSWVRUS1zY0NoV0VrdS1obHp1VHRlb0k0b0R5Ti1zRzF2N2ZBVmNLdmZPS1RLOFBIN3lqOEJHZXRLU21pNXY4M2FFVVJhcjI1bXEtUzNMY0YwYzdySDFGMVhGWXJjTk5ocC10VHlKWkJBTllvNm5lVHZUak53ZDZkaXpUNXJNVV8waWdWOG1KRnE1cXR5LVZXSlAwOVU2RWpqckp5Q3c?oc=5",
+     "publicado": "2026-12-12T09:00:00+00:00"
+    },
+    {
+     "fonte": "GuarulhosWeb",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOME1yWU1ySXF4XzEtbDJNM2hxQW5TUkpzaTY2TVF1MzJZOTFsOERFcVFsVDRZLXFFOGVydzJoM2VQaE1FcHIxNDdpOWx4Zk5xZjBzQW4xa2U2am5Sb2ttLXg2SWZpdDZiRFl6c25mdFpfY1AzVDVlNVo0Y19uZk5UWV9KYUhqMmJMRUM4WmZMeUNJWG9VMkEwc2V3YUFwR2U5U283dVZkd1E1ZEZvd29rSS1ZRWxKdDYtVFNpdlFPMUs?oc=5",
+     "publicado": "2026-12-12T11:22:42+00:00"
+    },
+    {
+     "fonte": "Gazeta News Guarulhos",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMEtYeVI3eTFXamZuUEtBRmVxbVFIbjByazlzdFpuU3ROZjZ2OWtLZHc0VFNXTmllRTd4bDQyQlBWM3N3azM4SWl6ZVdnMWNETU1ZM2d6clJRcFp0djJaTndMeGdma2RMWVpNTkJVN0NsVTJTQU1rajJnYUhlejhSMmIwcUpBaW1id3IxM29iVUlVUEJmQkp1ZWJyN1drNEk3MmNwQVNhY0E4Zw?oc=5",
+     "publicado": "2026-12-12T11:34:46+00:00"
+    },
+    {
+     "fonte": "Gazeta de Rio Preto",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRjE3Ykx1OWZHc1dJdnN2a1VRdWVyRTZFeVNhbEc0RzA2ZnRnbk9LZGNXX0tPTGF0ZDR5X2pOZUlfRHlLNV9lMkNEUmlfeXZIR21IRV9FeFNYX2ZPeEZmN1ZpbnBrdnUzZWU2ZWtYdklUNnFvMGZwNWJQMWFNT3ZvWE82NzNpaTRLc2RoMF9LZV9VVl8zMnFRQjdCc3J0M3p6VVFibi14RQ?oc=5",
+     "publicado": "2026-12-12T15:25:52+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T09:00:00+00:00"
+  },
+  {
+   "id": "f4260f3fd0ff",
+   "titulo": "Britânica que substituiu brasileira como pessoa mais velha do mundo morre aos 117 anos",
+   "resumo": "A britânica Ethel Caterham em setembro de 2025 Grupo de Pesquisa Gerontológica A britânica Ethel Caterham, considerada a pessoa mais velha do mundo, morreu nesta quinta-feira (10), aos 117 anos e 111 dias. A informação foi divulgada pelo Grupo de Pesquisa Gerontológica (GRG), com",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "10_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/11/britanica-que-substituiu-brasileira-como-pessoa-mais-velha-do-mundo-morre-aos-117-anos.ghtml",
+     "publicado": "2026-12-11T22:45:34+00:00"
+    },
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://www.metropoles.com/celebridades/ethel-caterham-a-pessoa-mais-velha-do-mundo-morre-aos-117-anos",
+     "publicado": "2026-12-11T23:14:25+00:00"
+    },
+    {
+     "fonte": "InfoMoney",
+     "tipo": "veiculo",
+     "url": "https://www.infomoney.com.br/mundo/ethel-carham-a-pessoa-mais-velha-do-mundo-morre-aos-117-anos/",
+     "publicado": "2026-12-12T15:07:15+00:00"
+    },
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://www.cnnbrasil.com.br/internacional/britanica-com-titulo-de-pessoa-mais-velha-do-mundo-morre-aos-117-anos/",
+     "publicado": "2026-12-12T15:38:12+00:00"
+    },
+    {
+     "fonte": "Vietnam.vn",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEYS1qNDFXYThHNGtfMENmeEZHandMYlMybXNzdzRxLUZCN1EzQXdDMFpUVHE5eXZfNW54aHR3V29HMkduR29TeFlwdzFNSFJUbU1xelZlTHlOOVBHQWRNeVpfenpGa2dkdjVLRlpIdzVxanUtQmtWNnN0WTloQQ?oc=5",
+     "publicado": "2026-12-12T04:34:29+00:00"
+    },
+    {
+     "fonte": "JM Madeira",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNFBYcVh4bi1SREZzb0RUd0tfYUVVeWNwTFdxblZWMXAwdHhFVFE0TF9vN1hxN1ExUmxnTFB1R2hKTDVjNnhHS3g1LTdkMC0wdGF4ZEFXdXAxZzR2MkU2Qmd3bklrMjBtU2pKMlRnU29CMkktMU5sVmJ4d1Y0bENrcjFaY1JXX2g3NDRLZW5BdFVhQWVOTDUzOE5ZTDh3ZGRSSWliTnAzeFBDQXVMYnVXLUhOMUJzcldDUldWT3pfX3FXdE1IVVpodWd2RC1LWlU?oc=5",
+     "publicado": "2026-12-12T09:12:06+00:00"
+    },
+    {
+     "fonte": "CNN Portugal",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQb3VpWWE1eW4zaXdhamVNMW9kb2tWUUx6SFh5NkZreHpWZEE5WTQzQjZOZ2dWLVhGejgxYWwzZ0w0dEhLVkhiQUt6SThsNHpYU2RtcVB4MmlrWXBjZzRBZ21lVW1NaVZDeG9FalY2SlhRb2dVWmZGWnlqcGNNWHpxVUQ4WVdjRjRnSDdVcE9YTDFrUl8zVDZGSUFicnRTRWF6b002N1MwQXlIWGU5MkVIaFhNM1FTZ1h5ejh4NjdKT1hsQzhiTmhzYVJBTFU0YzVIZXFORlhXV2NsU2c0WEp6ejFuMFRQOUlZYU1RZ2huYUdIVHJkd2FsU1d2MF9WTXVjeTBoTW1hamtPM2ltd2Mzbkl1S3ZQQWd4MEdsZnlRVHdHd01BYWo2QVdGYklLVUZYTnFVZFA3WTIyX09yVHFhOHV3NXpoQnVpcjUwN0lEcGpXS3ZQcm92TlBqc21IUQ?oc=5",
+     "publicado": "2026-12-12T09:20:51+00:00"
+    },
+    {
+     "fonte": "bra1.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNlhoeTJlaFhPc1R1WVkydlNyaHZfYnktMEF4VmRkR3RUU0ZFRjdiSVFkbkZKT1Z0YUNEUUJvbjJOUmZYdnV0OUdrS0NqVTczVTJUMERvS25XVkE1emRqUF9sSWVaYU1BamFpclFkUjFOTExXalNPX2VveTVhT0swQmhlQTk5S0RJYlRhcjFfX1BJbTRQeGV1UHhhNlRULVd1RHF0SWNB?oc=5",
+     "publicado": "2026-12-12T10:16:59+00:00"
+    }
+   ],
+   "publicado": "2026-12-11T22:45:34+00:00"
+  },
+  {
+   "id": "ec725f130679",
+   "titulo": "Recife sedia a Base Regional da Força Nacional do SUS",
+   "resumo": "",
+   "editoria": "saude",
+   "tema": "saude",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "5_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdUgyU2ZHWmRuQ3hJVHJFRmZ5eGJSelZYcmowUkJDcmtQdVN5SUJPR25EZU1PZ2JidlcwRm1kOThMai15ei1FWTRMNUU0LUkwb3dteGMwdllsWE43V3YzaFlBX2lzNVpINTBzNnBVQ19EWDl3UmdmNXRNaFVzd1N4b0k4bG9wWlRFS3djU2hnbWkwbTBsaEMtN0JtTFo4ZWhubFBFUEg2RnN3RkF0a3dmNUhxNNIBwgFBVV95cUxQVklteVlGbjFCVm5GWlhHWlVBTC1YdkpZakFPOVRIZThjTGtJd1FPbFNPYXhaVEQ3eGROQ0F1UXAyY2FxN18wREE2UWx6V1JuckdwcXkxM1V3RWNyQ3AwbWJaOFQ4RTdRSXV2M2puSjJNRHI4RGdlRDYyaVg0SVpndlZZR1ZESlJzMENJTFpWNkZXTXNwM1BmQW5BZEY3M1M2aHhNQlU5d2pFampfenEwWE5FbmRhaGFUWWQxZFZzUWpEdw?oc=5",
+     "publicado": "2026-12-12T15:30:18+00:00"
+    },
+    {
+     "fonte": "Governo Federal",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUlBQMGc5RFJXYXdFQUFwWFVvZnBTS3JaZ2hrblZxNDhsemxjb1pnXzJCTkEtT2ozY3NLT2lPSThvQ2VoU3NpVEIzNTlzRHczdVVYaVJRU1dJSXZLR2VlVTJ3cXBhb3hHV1c1VUppMlhPSUs4VTg1UFZudy1KMzZRTjJFTEFIM0pCemd0NnNxektFWjRBbzV3QmR6XzM1bWFDbzNBZ1pzOEZSby10UjdRczRpWXY1SE9JTGZlTi0wck5MYTlILVY4c0lZa2N3MFNfak9NWkh4ZzZUVW1sd2lKbnRCRzdyQnltZDZMN3haVXZfdnFzekpIVm8zM3dkUll6VzVFZndLNzM?oc=5",
+     "publicado": "2026-12-12T14:52:10+00:00"
+    },
+    {
+     "fonte": "Blog Cenário",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeUYyUlN2S1hFdzRTNWFxRHdsdXR3aEg3YWJrRjh4T1Z4OHlzSldpcDU4cktqSTBYR29fbnRkdWlHVE5EcWwxX1pGR0hJNXVFX29VU2lCa241TjdhWWhuQWxwbjhSMVZkaDR0d18xWGRXbVJmWGtDeWhqeHkzZy1Xc2h4VEVVcllCYjh6NGVvMHZsVEdxZUUwZVVXV01UMTkt?oc=5",
+     "publicado": "2026-12-12T14:55:00+00:00"
+    },
+    {
+     "fonte": "Taís Paranhos",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWVDV0tWUUxGUEQ0VDFER3p6QWlKazBpZUJydGJ2SUFvb0FKY3phcHYySUFOb013anhDSXBmS3pKaXVhUlJ5MGhnS2JpSklSSWhXU2lUdGVNek90cUtKa3E3RENmeW5HR0xnZE01dEpiUXNGa3p4NHZxaEZpMDMwSm1fbEpGQQ?oc=5",
+     "publicado": "2026-12-12T14:59:00+00:00"
+    },
+    {
+     "fonte": "Blog do Alberes Xavier",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnBOYVVwR1gzR21FalVZR1h6VW52RDNwVWdvMUc0MUE2WHJVcVg2elZSN3VvUWVNa2xhY2c0LVhWX1lKYUwtTWVlRmNKWG1NdWxpLUxlZWs1QTRiT1FZWkR1d0p2YlBfUUk0bllEUm5maTJOYndsSWVVTXBJX3hVT2tPWGVjYjVkUmx2V05NNm52aUo2NjRMbmR1S3VJQzBjVS1sUVd3aGNPR2hXWVFCS3UwOHFtbU1aZV9nVFVxYVRTSlJ4a212YXdlcUZjTFVGd1k5amZTZ3U?oc=5",
+     "publicado": "2026-12-12T15:17:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T14:52:10+00:00"
+  },
+  {
+   "id": "5b62652db441",
+   "titulo": "Brasiléia e Assermurb decidem título do Acreano de Futsal Feminino Série B neste sábado",
+   "resumo": "",
+   "editoria": "startups",
+   "tema": "startups",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHZROGtkZHNNR29rdk84TGtYX2NDeF9DRlRRQm1JSHJoalF2ekxvNFNBZnNuQnBSbVVEOWVUUEc3UEN6V2xKenhiMHp4dkhCenZCdnAzSkdrQjIyS1RkSHRnaE42em5XWUJHTE9RVFM0X2F2a1NrNWFnMkMwNV8wc3Y1aGNQZFBsd1FVSlpvV2pvaW1mNzNXbk9ObE9ndXJEQ19ITjdMWmxRWi1obWZXZmxmMWpNU25LQ2N0bXVWSnN3eV9BNHNYM2Z2QjdRR0hYbTVibTdZemJ4UkJ6ZTAybtIB4AFBVV95cUxPcHZROGtkZHNNR29rdk84TGtYX2NDeF9DRlRRQm1JSHJoalF2ekxvNFNBZnNuQnBSbVVEOWVUUEc3UEN6V2xKenhiMHp4dkhCenZCdnAzSkdrQjIyS1RkSHRnaE42em5XWUJHTE9RVFM0X2F2a1NrNWFnMkMwNV8wc3Y1aGNQZFBsd1FVSlpvV2pvaW1mNzNXbk9ObE9ndXJEQ19ITjdMWmxRWi1obWZXZmxmMWpNU25LQ2N0bXVWSnN3eV9BNHNYM2Z2QjdRR0hYbTVibTdZemJ4UkJ6ZTAybg?oc=5",
+     "publicado": "2026-12-12T14:35:46+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T14:35:46+00:00"
+  },
+  {
+   "id": "b9cccd33a971",
+   "titulo": "Autoridade de Energia Atômica britânica sofre ataque cibernético",
+   "resumo": "Bandeira britânica, em Londres, em foto de arquivo Neil Hall/ Reuters A Autoridade de Energia Atômica do Reino Unido sofreu um incidente de segurança cibernética na quarta-feira (9) e, por precaução, suspendeu o acesso a alguns serviços da Microsoft, informou o jornal britânico F",
+   "editoria": "tech",
+   "tema": "tech",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "6_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml",
+     "publicado": "2026-12-12T13:15:48+00:00"
+    },
+    {
+     "fonte": "InfoMoney",
+     "tipo": "veiculo",
+     "url": "https://www.infomoney.com.br/business/reino-unido-agencia-nuclear-suspende-servicos-da-microsoft-apos-ataque-cibernetico/",
+     "publicado": "2026-12-12T14:40:53+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-12/autoridade-de-energia-atomica-do-reino-unido-sofre-ataque-cibernetico",
+     "publicado": "2026-12-12T13:32:07+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/autoridade-de-energia-atomica-do-reino-unido-sofre-ataque-cibernetico"
+    },
+    {
+     "fonte": "Agenda do Poder",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSk9RMXdIbkVvT2tyRG93TFVtRU5TVloxdlZwUVRVVV93NDFabGVuN2Q1eFFTNXM5ekRPNXg1cm95Y3FUN090T1FjQ1JZNFpDS3UtSjVzd2dzaXpsMWdHUmVBbzZGNkNVNm1oajZVVHlmUlVlaGFfbVRUczF4UGc3X1JKbElPVDdpeFNuWGMwbHA0LUlwUEVDRGxRaGV0RlI5aTFPMHZrVC1WSkZzLUFlbw?oc=5",
+     "publicado": "2026-12-12T13:55:00+00:00"
+    },
+    {
+     "fonte": "BandNews",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWF3Y3lkY0ItYWd6XzN1Z3lhR3ZfVXJHa3FxcnZsSHhEeTU4OWpDVnRTTGI0R1FBSWdWbVhWOUFINFNQdmstbko2NTB6MkVPUG9rNGJFeC1RUDlYYlNZbVFaYmdBeXBmVnF4QkQ2Szc4bDZodW1FNnhhX2s0TXVHR19ZUC1QUEMwLWJqRnlqby1QRVpYZGF0d25BOG9STzNrb2g3bW8yYUY2QWs4cThMOG45dzlnUklBbUg0RGkwSnFvSW1OLUVIZnNPMHlTNXM?oc=5",
+     "publicado": "2026-12-12T15:51:19+00:00"
+    },
+    {
+     "fonte": "Diário Carioca",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUpfRTN0OWlWNzJ6bDkzSy1rMFFmUld0c2ZJSlNsaVU0RTVNcXVuM3dKWjdiTzhnQU53Yy1LZE1ESDdxNkxvbERtV2pqc0t6YzJUUmI2NGQ4OHVDZGhhd2Z5dnlRSU94M2pwYk9pQnppZXpWYjMtdGw2eVZCeXVYOTJ0TFp3LWlsZWVaUzlGcTFOWnpz?oc=5",
+     "publicado": "2026-12-12T16:06:54+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T13:15:48+00:00"
+  },
+  {
+   "id": "0a45e5acbbfe",
+   "titulo": "Aposentadoria em 2027: o que muda nas regras de transição do INSS a partir de janeiro",
+   "resumo": "Em 2027, a regra dos pontos sobe para 94 (mulheres) e 104 (homens), e a idade mínima dos homens chega a 65; veja tabelas, exemplos e o que não muda.",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "6_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Exame",
+     "tipo": "veiculo",
+     "url": "https://exame.com/brasil/guia-do-cidadao/aposentadoria-em-2027-o-que-muda-nas-regras-de-transicao-do-inss-a-partir-de-janeiro/",
+     "publicado": "2026-12-12T07:30:23+00:00"
+    },
+    {
+     "fonte": "Seu Crédito Digital",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80YUR6RnFuTi13dnpSR25rZUZpa0h2ajQ3OVB2bkxZQmFZUmJkM0FqRG5QNlJkaXFOOXBHMEdFTEdTQzhpTXRob0dEZzlpY0M2NHNLSVJfUlMwR09lM2MyZ0lUVXJGcE5mU3g4aFFfeUVnRGZPdXVlVTc4SkZFZw?oc=5",
+     "publicado": "2026-12-12T11:00:00+00:00"
+    },
+    {
+     "fonte": "BNT - Boca no Trombone",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdEJ4SzlJZ0pZSzdhTzRSc25sVzlrQ2NkRVJUTUU2REw1ZExCcmZXdS04NkFORkEwUU4tUU1ySmhnQkhhX3dfNXN0Y1ByYnlEMVhxU0dyRnpmRVR3aVJxRV93bkRSejUybkFJN09TdDJQUWVuX0txWVZHTFJqWGxJY0RMRXF0akxQ?oc=5",
+     "publicado": "2026-12-12T11:18:00+00:00"
+    },
+    {
+     "fonte": "Agência Brasil",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdEtvRHhDTzd5UHZqVUVvOFBZYUgxVEFvRzdoYzR5NnY3NS1DVFUySlRaSE5RbjRoSzhOb2hDZGJCS1hIRnpFdjdoV2VWMW5ZM2R0UDhNdTNHakRIby1telNsVy1tSHBacU1ickFsZVBYTHRyUjVlV1oydW4wcnlYSjc5NGNPbTktc0ZyZmpOQVhyakd0THNycWo0bThtNklsX1lEU0Rzb0ZCdzVOdEF3NDkxYzlXWnZWN3VOd1BtbFhHb0txRFp6Z2lB?oc=5",
+     "publicado": "2026-12-12T11:30:00+00:00"
+    },
+    {
+     "fonte": "Sucesso FM",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeTlxaEhfWGdRQnE2TkVxakpuOUVrMVYxNnZGMUxOM1hsbFdkeGNySUxkZE51NUI0VWl3dF9BdTc3a09udVRVVjJXUnhuQl9TSEI5RE1wS2JmWnlvT1d4MkpNdnhka1lJOVluRHhjNnNyQmRkYUkwUTN1bmNQbFJ3dHR5Qm5weVRlRUxRZzhxbGdZM1N6aVVUV25ITUgtYjB3S2FfOV9qbGo3aFIzSTZCZ2FkcVlscENiMGU3ODA3RQ?oc=5",
+     "publicado": "2026-12-12T16:02:17+00:00"
+    },
+    {
+     "fonte": "Band News FM Curitiba",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWFl3S3pwdTdwT2Y0VEZqM3IwSW9yYndSZHZmR0phUkxyWWExZDV6WnB6dmtBTE5abWpZNl9WQld1SVNNVHZxSm41X2dDV1o5ajAtazctWlFPNDJyOWFRQTNORTQ5Mlk3TE9lRU9aRzBJRUNRVG1OZnZYTjZnRk02VVdROXFQQmwyT2NTSHpOM1RfemlzSWc?oc=5",
+     "publicado": "2026-12-12T16:19:11+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T07:30:23+00:00"
+  },
+  {
+   "id": "b7cab15a5010",
+   "titulo": "Sarney é internado em São Luís para tratar infecção, diz filha",
+   "resumo": "Ex-presidente de 96 anos passa bem, segundo Roseana Sarney; ex-mandatário esteve hospitalizado em outras ocasiões neste ano",
+   "editoria": "saude",
+   "tema": "saude",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "6_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://www.cnnbrasil.com.br/politica/sarney-e-internado-em-sao-luis-para-tratar-infeccao-diz-filha/",
+     "publicado": "2026-12-12T01:17:05+00:00"
+    },
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://www.metropoles.com/brasil/jose-sarney-e-internado-em-hospital-de-sao-luis-para-tratar-infeccao",
+     "publicado": "2026-12-12T02:16:01+00:00"
+    },
+    {
+     "fonte": "Poder360",
+     "tipo": "veiculo",
+     "url": "https://www.poder360.com.br/poder-saude/jose-sarney-e-internado-em-sao-luis-para-tratar-infeccao/",
+     "publicado": "2026-12-12T10:36:26+00:00"
+    },
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://www.terra.com.br/noticias/brasil/politica/jose-sarney-e-internado-outra-vez-para-tratar-infeccao-diz-filha,ccc68f90ad1a2677ae054b0e54aa07eeryd4c9ks.html",
+     "publicado": "2026-12-12T11:24:20+00:00"
+    },
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/jose-sarney-e-internado-em-hospital-de-sao-luis-para-tratar-infeccao.ghtml",
+     "publicado": "2026-12-12T14:32:24+00:00"
+    },
+    {
+     "fonte": "SBT News",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEZPRVZzM0dQWGxybmpNWU9LYUFRVHJ3MFZuNTVYamtqWXhGWlFYa0RRdGh3TXZtVEVLcjVBYlBmMEtiNmtNU0JtVzBsLUVieXJrUC1FeUtCcERfQ2RrLWR2S3NEdFdkWWFBUW5lTWdOa3dBazY0dThXY1UwcVI4NktHNTJLMnZWcThvcllGYUpHYmNnRzBlc1YwTEt0aWlyUWc?oc=5",
+     "publicado": "2026-12-12T15:00:49+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T01:17:05+00:00"
+  },
+  {
+   "id": "53d689d05ce3",
+   "titulo": "Lula adia anúncio de ministros do 4º mandato para depois da viagem ao G20",
+   "resumo": "Presidente afirmou que ainda está conversando com partidos e só fará anuncio dos nomes após voltar de viagem",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 6,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "2_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://www.metropoles.com/brasil/lula-adia-anuncio-de-ministros-do-4o-mandato-para-depois-da-viagem-ao-g20",
+     "publicado": "2026-12-12T16:03:50+00:00"
+    },
+    {
+     "fonte": "Portal VV8",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSDU4OGI2LWtFR000WlNUY2dTc2pWVTl3U09JWFFIdmpzN20xUG1OTFRZdjhVMnJTTWJBT0xlSWI4T2o4QkpqUmwxMjdzQkxUTHZOVzVWTXcwel9MVU5jaXowMjZRcmRaVVZIdWM0MHUwcG9RZUxQVjlsWWc0eGJUakxtQXIxZjRtSnM4Wi1YazQ0ejhITm1oWg?oc=5",
+     "publicado": "2026-12-12T16:12:40+00:00"
+    }
+   ],
+   "publicado": "2026-12-12T16:03:50+00:00"
+  }
+ ]
+}
