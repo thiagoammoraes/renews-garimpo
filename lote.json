@@ -1,0 +1,459 @@
+{
+ "gerado": "2026-12-19T16:20:06+00:00",
+ "gerado_brt": "19/12 13:20",
+ "candidatas": 76,
+ "itens": [
+  {
+   "id": "a8ddd091c67c",
+   "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+   "resumo": "Os turistas estrangeiros movimentaram US$ 10,1 bilhões na economia brasileira entre janeiro e novembro de 2026, segundo dados do Banco Central compilados pelo Ministério do Turismo. O Segundo o ministério, o valor é o maior já registrado para o período e representa um crescimento",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 9,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "4_fontes",
+    "bilhao"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
+     "publicado": "2026-12-19T14:55:32+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-19/turistas-estrangeiros-gastam-us-101-bilhoes-no-brasil-em-2026-e-batem-recorde",
+     "publicado": "2026-12-19T15:01:48+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/turistas-estrangeiros-gastam-us-101-bilhoes-no-brasil-em-2026-e-batem-recorde"
+    },
+    {
+     "fonte": "SpaceMoney",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZVFnQmwxSjNYOFUwbi1SUk1SRzFUTXBaSzJqb3dxMEVjS0hqNXc3WVE4YlJuallfWTFzUTNmNXdsR1hjdy1sLXJ6VzFfZHp1Y3k2SnAzUHhnNmVaZE9jWUdnUm5iMXFqMThBREQwRVZ1X1EtdlNKQzdaUE5zdWNaSVVuTEpKZXlrMUpLZg?oc=5",
+     "publicado": "2026-12-19T15:38:00+00:00"
+    },
+    {
+     "fonte": "VEJA",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0JtRTB1OHg3aE1IYlVBVmZ3REZhYkg3QXpHSS1GVFg3Q0ZWQ0tfMHpiYVlyWGtFek1qWFFGdlp4cF8tbkc2UWttRUoya2djeWY3dWw1MlFBV0szVnNYV3N1RXFRWGpnQk5mS3dzblBIYTM3aHloNkFnMkt1VVlSeURraXlsNVFEdWdYWTc1eUI2cHlvdkRLWUVCMzRNQ3ZwOWo5M0JaRmVmcFBWYkVENXNqM1YzYVBNbUE?oc=5",
+     "publicado": "2026-12-19T16:18:31+00:00"
+    }
+   ],
+   "publicado": "2026-12-19T14:55:32+00:00"
+  },
+  {
+   "id": "9815fa461236",
+   "titulo": "Lei da Dosimetria: Moraes assina redução de pena de mais 40 condenados por atos golpistas",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF), Alexandre de Moraes, assinou neste sábado (19) mais 40 decisões que reduzem as penas de condenados por crimes contra o Estado Democrático de Direito, com base na Lei da Dosimetria. Com isso, chega a 107 o número de penas recalculadas ",
+   "editoria": "politica",
+   "tema": "politica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "4_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/19/lei-da-dosimetria-moraes-assina-reducao-de-pena-de-mais-40-condenados-por-atos-golpistas.ghtml",
+     "publicado": "2026-12-19T16:16:47+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-19/stf-recalcula-penas-de-107-condenados-pelo-8-de-janeiro",
+     "publicado": "2026-12-19T14:34:18+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/stf-recalcula-penas-de-107-condenados-pelo-8-de-janeiro"
+    },
+    {
+     "fonte": "stf noticias",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1dJa1hjNjlWbDUyQnRSNGVXV1JfckJCRFlQbU40MXNUWGE4cG5MVFI4UjRrd2JkMFNFaUowZmJyRVhQMGlOX3BaaFNRdXFYQndhQ19BSGtVanJBaFJSSlJLUTJSaFNoTE9SMDhjc3lIWVNYbDhGWVFWQTdWb1hEXzlid0lIU0FGZkFVVlRNcm5pakdiaHNCWFc1OVl1aXFiVmc?oc=5",
+     "publicado": "2026-12-19T14:10:00+00:00"
+    },
+    {
+     "fonte": "Facebook",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMzFfMktmdFY4T2VhOVZ5WWRmS1F0TS16TGE0Uk0wWF9HN1pLR25zZl9aVzJ5MWZkVkpkc1RYbzhBN090SHFvYmd2c0pnUmcxRGlaWHF4MEIzbk1CaGxoamNRZzdzU2w5MXVKblFVeFZYQTdHMGUwRGp5MDdUZkdQdWZVNGtEWmhkVV9fREw4cXZYcEkwSkFpYXIyckhtdVIzMW9jSkxpLW9BLS12b2lpWERPTWVEZ19qcXppd2tGWHlmTGRTWE1zeWlKa29VNUctOVFtT1I0cWNpMzZKWnc?oc=5",
+     "publicado": "2026-12-19T15:27:43+00:00"
+    }
+   ],
+   "publicado": "2026-12-19T14:10:00+00:00"
+  },
+  {
+   "id": "654ad4ef51bd",
+   "titulo": "Senado dos EUA vai investigar como Trump levou país à guerra contra o Irã, diz senador",
+   "resumo": "Democratas conquistaram vitórias expressivas nas eleições de meio de mandato de novembro, garantindo grandes maiorias tanto no Senado quanto na Câmara dos Representantes",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "6_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-vai-investigar-como-trump-levou-pais-a-guerra-contra-o-ira-diz-senador/",
+     "publicado": "2026-12-19T15:03:23+00:00"
+    },
+    {
+     "fonte": "InfoMoney",
+     "tipo": "veiculo",
+     "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-investigara-como-trump-levou-o-pais-a-guerra-no-ira-afirma-senador/",
+     "publicado": "2026-12-19T15:33:00+00:00"
+    },
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXNFaXRSYVNMVUZEc0M0SlEyUWNKZmQ2OWp5aTA4WURjWjhld3FBV05WeGdkSTRnem81bkh6VkdNMjdJRGdpNWdtSlpCWTFKX255TkpSc1pfTHVRRy1EenVvbzlMZ1VhUWVBRDVVWGxwZTZoSTVqY3Myczk3M0FBVnB3VlpacWFadmJmVzFzLXlSX2pkZS1mTzBGWkFkQ2xoaS1uMjV6a2xzX0RFN09sbUQ0YVJxQklnUW9GUmdLVzJVSmkyb3YtWXBPRjNNOWpBWXo1NEc5c004ZTlLTXJiWS1ROXhYNUQ1eEZ6UzEyMUw4OGt3ME9UWm40MmNuQV9l?oc=5",
+     "publicado": "2026-12-19T15:19:00+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-19/senador-dos-eua-vai-investigar-como-trump-levou-pais-a-guerra-no-ira",
+     "publicado": "2026-12-19T16:01:32+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/senador-dos-eua-vai-investigar-como-trump-levou-pais-a-guerra-no-ira"
+    },
+    {
+     "fonte": "Valor Econômico",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSk92N2pOZS1lS2tJM1c2Q3ByVDloSi02VW9DcUstbTlOZk1LS0VJNGNWZy1TSGc1cEI5S29kTHc1ampyRFgwblVidDgtWHJJQVhjd0xRTXRiQXRaNE9JVVNxdFdjSlRMZjVDTV9CQ24zM0hRN3NLZDRpd2FSSHFmUFJqMmZCejlKd0N6dlJ4clRGUmtjRy12QzlWQjYzYXdwNW9vcVM1T1dRMFZ4UGVEaUc3ZldScmd6QjJyQzY5X2JkUllm0gHTAUFVX3lxTFBLQUd4ZlluaWl1eG5NZk91WkZibkYwVk1GQnFQLUllR0owWnNUWTA3MjlTYjYwS084dTJKUmN0YkNRYzczZzlSOXhSVDFxRWFxVTROb0I3dDFxeW9CSEJxSFRLSEhHTmd4Q1BtSW1EXzJVUWtydGJrV214VFdmQW5LS0h4b05qeDVDV3JhYy11Ty1Vd2JqdS1mTVg1ZHFLZVI3S3Zmd285NFNqcnBvMy1la2N2aldieGNjVHBBWDZ4cDlTUTlSQW5idm9qdEUwLWJIVlE?oc=5",
+     "publicado": "2026-12-19T13:21:05+00:00"
+    },
+    {
+     "fonte": "UOL Notícias",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM2VNb1dUUk16TEtNYkpWeEl0MEs3SEd4NmJCbjBxNmt6d1BNekktOFI2bG5qLURfN09RTWV1MzdQU1NLOUcxNmVSTGlzNmIwazFPdWlDQTZwOU54aXJLd1AxdDFGS3ZadjZMNzF2SFgtMFM2LURPeTNpLWFwanZ5S1F4MGV0MElvUWZVZ2NDRmR1bmNRTWotVlFHcHBpMUppT1ZEWVEzOGFvMjQ1a1R4WXFiSDhoMEllOEJKdUxuOUdINTBXMDE3ZmhOQWgxTzRoZl9GSHgtWlV0dHpDTWVDbV9yaDFWbFlsZmRlOXpQOEU?oc=5",
+     "publicado": "2026-12-19T15:19:33+00:00"
+    }
+   ],
+   "publicado": "2026-12-19T13:21:05+00:00"
+  },
+  {
+   "id": "de826199a538",
+   "titulo": "STF condena Tagliaferro, ex-assessor de Moraes, a 11 anos de prisão",
+   "resumo": "Primeira Turma encerra neste sábado (19.dez) julgamento virtual e fixa pena para ex-aliado do ministro",
+   "editoria": "politica",
+   "tema": "politica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "16_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Poder360",
+     "tipo": "veiculo",
+     "url": "https://www.poder360.com.br/poder-justica/stf-condena-tagliaferro-ex-assessor-de-moraes-a-11-anos-de-prisao/",
+     "publicado": "2026-12-19T14:24:57+00:00"
+    },
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeDY5aW1IYTBqR3hiMVdGQ3dPcHZvS1lCRmtIRFhvWFVHSHNWZndBS19qSHJVYXV2NHg4dHdEeXdjZmJUZ2tvaHIwUWhBS2ktcDRObUFQZnBpZEl6NmpKQTFiM05rTFpwdFExU0hNYWVteWc3V2Z1WXZoSUVyY3Y0Y2JsUGsxelYyQmZBWFJKMnQxaEJNRi1ERTEzZndjMUJuQUpHTTRxRzdDOXJncUxaVEp1aVlKUjFEYk5ZTFlKRFhfNUtGLTZ5YUJManBieTV4WTY5SFFna2N1WUlVUWRRY3RVejBPa2Y1bGFDNnVCQk9hQjQ2cGFIdHdNaUpCMGM?oc=5",
+     "publicado": "2026-12-19T15:59:00+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-19/stf-condena-ex-assessor-do-tse-eduardo-tagliaferro-a-11-anos-e-4-meses-de-prisao",
+     "publicado": "2026-12-19T13:31:51+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/stf-condena-ex-assessor-do-tse-eduardo-tagliaferro-a-11-anos-e-4-meses-de-prisao"
+    },
+    {
+     "fonte": "Folha de S.Paulo",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY1p0Y2s1d0xNSGdWME54dHBWVE5SWUZMeHFPcFVHTERMTXhWQWhGdnZ5eldLdjVISGNhUUtwek1tM2V5dFlPdVlodTVDeW1BaHRKUDFNbkdDa2RHTURLM0pJOXk4NWtGSTV4c3lMUUJ2WlZmeS1EdjlBV0xwWU5zWk5sY2lPWC1mUUJnSS1WVW5MSzRqVzYtZGtZdmVjQTFvMlE1OEg1WWR2bXZGeE5GZ0trMW1laVRLRUVoeg?oc=5",
+     "publicado": "2026-12-19T13:12:00+00:00"
+    },
+    {
+     "fonte": "UOL Notícias",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSGxlbE5wNlc0cERhd2Z3OV96TlN0VXlkaDROdHFGQ0ZwYms4TjV5UlZlS1JtaDF2TXFhU01MaUlIQUZvUXlwYkNnX0dFNkx5TldTZGR3dDJDR05ZUTRGTERQTVpNT0xFUEIyeVZNMXZUZjNCN1lGVXNtcTNXWERaWDZiSFdBaE9uYlRUY0V4ZTRyZEVIS3N0RUx6MDZSRW1ralFNR2tqM3hvMFlKS19uM0V0bGZBNlMyWVVUdkJXa3poZklsNVk1MmFEX0FqanAzT2lBQWFFMA?oc=5",
+     "publicado": "2026-12-19T14:06:05+00:00"
+    },
+    {
+     "fonte": "Diário da Manhã",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3QtUVFSUFNMd1FCSkctSkdpbWJTQ0g2cDJtRkpTREVnUUxNX05xS1NiV1I5R2pwQzNtWm95NkV3dDJkdFlzbG1WMzNBTXJaRjFSMG8xSjd4OWxfdUl6dGtzTDRrY1pOZ2RVSEtBTThTNWZEalNBb0JzaEVhVzByRWZ6TzM2Q3FFeU5xMFhXdkNkQ0xBLWhxdw?oc=5",
+     "publicado": "2026-12-19T14:13:00+00:00"
+    },
+    {
+     "fonte": "MundoBA",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaldoRGo4cW8xd2dpY0FSeG9pUFZ0TG5VNkV0dUkydlBqQTEwelNzUXl1UUZuNk8wTGE2UmlzcG9RV01mLTdyWGM2ZTZmR0YwVHVTUGpZUUxyUC1mblJUUG5WUHdTUjhPVl9pazFFSGc3a3hSU3ZYbDlNWTNYQWluNW9vSVFZaVExb0ZGNE1lV19UYm5EMmFSU2tBUngzVmFCWEw5Zw?oc=5",
+     "publicado": "2026-12-19T14:20:00+00:00"
+    },
+    {
+     "fonte": "Vero Notícias",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZHlfRS01bGFlNXRKYkJVSXd6MjdHQkVZTHhoWTVxeG1MWkZkQVh0Q1Rxb3VaY08xUVNVYng3WVhzZ0FIcTMxcGF4X1phRE1MSlZRYlF1V1dFUGFBU0pBUEd0dS1USzA5SFZqTlZHSzZQTUxRUHllcTFqYmViSVRuU3Q4d29IWmhWRDJTcHEtZUQzOXc3bUp1RkE2LWVtWXVGcjFiMTBaeDVzQm1aeEdRNDVzcnY?oc=5",
+     "publicado": "2026-12-19T14:31:39+00:00"
+    }
+   ],
+   "publicado": "2026-12-19T13:12:00+00:00"
+  },
+  {
+   "id": "99df55d25202",
+   "titulo": "Ucrânia acusa Rússia de atacar navios comerciais no Mar Negro; líderes condenam ação",
+   "resumo": "O governo ucraniano mantém contato com as autoridades romenas para reforçar a segurança na região The post Ucrânia acusa Rússia de atacar navios comerciais no Mar Negro; líderes condenam ação appeared first on InfoMoney .",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "12_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "InfoMoney",
+     "tipo": "veiculo",
+     "url": "https://www.infomoney.com.br/mundo/ucrania-acusa-russia-de-atacar-navios-comerciais-no-mar-negro-lideres-condenam-acao/",
+     "publicado": "2026-12-19T15:18:00+00:00"
+    },
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb09rVGlTZEsweTFsaDkxMFpobXlyOVRrNFpXRGR5WGdfZHlaazhIeDMteThjbGc0ZWllNmdmdDJIZWVVdmp0VlVKMHU3RkhHekR3SGpXSUNTb1pZWE5kdzI4ZFE1T1QzR0ZvY1NrR2cxU2hKeG50b21mTk5YR3hRZ1U3S2ZXTWpvYjdqb1c4Uk5UblNHT3pEc3M1WEhrUWFJby1Qam1GVEF4eklrSGZLaThkQlVlTnBFeEFzajFLVVZDTFh3SC1KM3FTaFlFZFdXcXltUWdRVTJMeG8?oc=5",
+     "publicado": "2026-12-19T16:05:00+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-19/romenia-acusa-russia-de-atacar-tres-navios-de-carga-em-suas-aguas",
+     "publicado": "2026-12-19T15:01:40+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/romenia-acusa-russia-de-atacar-tres-navios-de-carga-em-suas-aguas"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-19/ucrania-acusa-russia-de-atacar-navios-comerciais-no-mar-negro",
+     "publicado": "2026-12-19T15:34:15+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/ucrania-acusa-russia-de-atacar-navios-comerciais-no-mar-negro"
+    },
+    {
+     "fonte": "SAPO",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamF2MDZhXzZKRnB4TXhQRWNpdS1uUEVYYzVhNmVCN0ZicXdWUDgzY1Fya0pjQTREbGhjb2JYWjlYbGxLU1dLZkZ6cWVOYm9JMjNsSFJLckhRU1JuZUFQYzFRaFVfaGx3NWF0WE54ZWYyUldSbTVZd1pTTjc0ckstSl9Kd3RDLWV0LUIzQTFJNGZ3TWQ4MmxMcUx6WkEzbU5Dd0tJa1JST1k1dGNCdW9GMHRR?oc=5",
+     "publicado": "2026-12-19T12:45:00+00:00"
+    },
+    {
+     "fonte": "Jornal SOL",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQW8wZmd5TkJNdlc5RzE0SEoxYlJCa19HdVFUSHgyQktDQk9HYjVBVkVldEViVXl3YThUeVQ0WEprMTJCWmdabGtuRzFxbk5maXVkbkN2bEFfOHNkOW84MmNrT2tibTVPOFNaUnJxc3preTkzTXhSbHRyQzVITmw1TWVFTDh2UVhYYjFiQ2c5bWNobTBoSUVoNVRPejFUMG8zMG1Fb2NtRTlleEFfQmdhaWV1bDdmOHRlXzZNMkgzREQ3aFdRRW5IYngyRG5RSGgwMjRDYS1lZHVpclZnaHB1OHBQVFlDNjBO?oc=5",
+     "publicado": "2026-12-19T12:58:02+00:00"
+    },
+    {
+     "fonte": "Correio da Manhã Canadá",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1ZqampPbHBqcjNfMjBhdGxGLVZIcHNPVzZpa2tncW9TNENXeTNWT1FCOFQ1eDJIRDlPWmZERE9YU1AwWEFtQzdkQmFpRXZaeE9WOVpwNWRiNVlvZm4zUFdYUGNYMHo1cGtfZ0c2SW1RMG80SWx5cmhaX2ptSDcwWFQxQjB5NEFvbmtZSUY2Y1ZoODd6X1k3anZ6S2Jrc0pheER5Zg?oc=5",
+     "publicado": "2026-12-19T12:59:42+00:00"
+    },
+    {
+     "fonte": "Observador",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVzMyYW9jcU9BRXN0TzctbXM0MGN3YlhLMVRIdXFYLUxsV2tMOWtyMlpYT1lZWjlUMmQ2enRnNUZNSHpCOTI5aDNnUDZNTTBFTmFIaFZ0R3AtVFBsbjBNcGRfQUdSeXRRZlVRTXNEQkdNSTVreGxXZnNZYkxsQUplbDRUc293cFVLencxRXVNcXpwcW1RYXdWaXJ3cF9pT25ZTUJkQWo1YTRSNDlFRHpRY1ZzU0o1Y2Z2VTVadHIyWEU2U0lYaXNMTjZCMXNKSnp1UFhzbTZ6MnBaa2lkTXc?oc=5",
+     "publicado": "2026-12-19T13:04:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-19T12:45:00+00:00"
+  },
+  {
+   "id": "833f035100cd",
+   "titulo": "Japão anuncia mais US$ 3,5 bilhões em ajuda financeira à Ucrânia",
+   "resumo": "País precisa de US$ 18,1 bilhões para cobrir suas necessidades financeiras em 2027, segundo o governo",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "3_fontes",
+    "bilhao"
+   ],
+   "fontes": [
+    {
+     "fonte": "Exame",
+     "tipo": "veiculo",
+     "url": "https://exame.com/mundo/japao-anuncia-mais-us-35-bilhoes-em-ajuda-financeira-a-ucrania/",
+     "publicado": "2026-12-19T12:18:28+00:00"
+    },
+    {
+     "fonte": "Poder360",
+     "tipo": "veiculo",
+     "url": "https://www.poder360.com.br/poder-internacional/japao-anuncia-ajuda-de-us-35-bilhoes-a-ucrania/",
+     "publicado": "2026-12-19T16:05:50+00:00"
+    },
+    {
+     "fonte": "Vietnam.vn",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnZDQmx0c3lWei1DckNvTEFJbmdRZS1jd1BUcW5iTmdCa3ZfTlhKWC1JT09BaktJdjFvTU51djdYZThGb051RW1TbnpRdlgtU1ZfZlpPdm9JSS1BZUVwQnRIbkRsRktuZlpJWTVtRXJoeGFkN2NyOW9PV2hBVk1KaGVHX3RpbWtaSGY3MmlYZ21CVTFrdlQw?oc=5",
+     "publicado": "2026-12-19T15:38:54+00:00"
+    }
+   ],
+   "publicado": "2026-12-19T12:18:28+00:00"
+  },
+  {
+   "id": "fcae23fd249c",
+   "titulo": "Fachin cria Câmara no CNJ para revisar possíveis irregularidades em precatórios",
+   "resumo": "Resolução estabelece procedimento para questionar créditos, prevê suspensão de pagamentos e regulamenta mecanismo criado pela EC 143",
+   "editoria": "politica",
+   "tema": "politica",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "3_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Exame",
+     "tipo": "veiculo",
+     "url": "https://exame.com/brasil/fachin-cria-camara-no-cnj-para-revisar-possiveis-irregularidades-em-precatorios/",
+     "publicado": "2026-12-19T11:20:38+00:00"
+    },
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://www.cnnbrasil.com.br/politica/fachin-cria-orgao-dentro-do-cnj-para-analise-de-possiveis-irregularidades-em-precatorios/",
+     "publicado": "2026-12-19T16:09:27+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-19/fachin-cria-camara-de-conformidade-de-precatorios-para-prevenir-irregularidades",
+     "publicado": "2026-12-19T14:34:15+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/fachin-cria-camara-de-conformidade-de-precatorios-para-prevenir-irregularidades"
+    }
+   ],
+   "publicado": "2026-12-19T11:20:38+00:00"
+  },
+  {
+   "id": "5e7c8b677f5e",
+   "titulo": "'Natal do povo': novos protestos contra alto custo de vida preocupam autoridades e donos de lojas na França",
+   "resumo": "O ministro francês do Interior, Laurent Nuñez, anunciou a reativação de um dispositivo de ...",
+   "editoria": "politica",
+   "tema": "politica",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "3_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://www.terra.com.br/noticias/mundo/europa/natal-do-povo-novos-protestos-contra-alto-custo-de-vida-preocupam-autoridades-e-donos-de-lojas-na-franca,1f86322e98d74e3cc629406104d4f255cxn7sfcn.html",
+     "publicado": "2026-12-19T11:40:06+00:00"
+    },
+    {
+     "fonte": "Poder360",
+     "tipo": "veiculo",
+     "url": "https://www.poder360.com.br/poder-internacional/franca-tem-novo-dia-de-protestos-contra-alto-custo-de-vida-assista/",
+     "publicado": "2026-12-19T13:38:42+00:00"
+    },
+    {
+     "fonte": "Poder360",
+     "tipo": "veiculo",
+     "url": "https://www.poder360.com.br/poder-internacional/veja-imagens-dos-protestos-contra-o-alto-custo-de-vida-na-franca/",
+     "publicado": "2026-12-19T16:03:16+00:00"
+    },
+    {
+     "fonte": "SAPO",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXludUdERW9ydEphVWRXeDBGVWJOdDAwbUdxcUR4aTJrZ2hhVkFNbE5wUFZteVZ0dlJyUmxodm5Yb1lWcllPcUdkbU4tTWs3ZXdvNGhENlJYaGhJcEtNcmlqbHdPNHZPbDJqQmRIUjl1R085Q2xIYTJuTG0waW55VkhScUNsSHFuSzJHcGtDbmg1enJobUVYbGtSemNIZ05FSldUVUxxTFpYZE81SXJORExB?oc=5",
+     "publicado": "2026-12-19T09:20:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-19T09:20:00+00:00"
+  },
+  {
+   "id": "5c1633c33ae2",
+   "titulo": "Moraes reduz penas de mais 40 condenados pelo 8/1; total chega a 107 casos",
+   "resumo": "Corte prioriza analisar casos de quem está preso e de quem recebeu penas menores. Débora do Batom vai de 14 para 9 anos e 6 meses",
+   "editoria": "politica",
+   "tema": "politica",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "3_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://www.metropoles.com/brasil/moraes-penas-condenados-casos",
+     "publicado": "2026-12-19T15:53:39+00:00"
+    },
+    {
+     "fonte": "InfoMoney",
+     "tipo": "veiculo",
+     "url": "https://www.infomoney.com.br/mercados/moraes-reduz-penas-de-mais-40-condenados-por-atos-golpistas-e-total-chega-a-107/",
+     "publicado": "2026-12-19T16:06:00+00:00"
+    },
+    {
+     "fonte": "Portal Cantagalo",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnFHMW84bWt6QXlaaGlfcjQ2aFhDUC1NTjFZRXZNSjBpalBVc1NLZHdCaWc1ZnpSdlV5dXJhRDVBOHRCdDI5X1ZmV2sza2k2NFVRZDNfbHN1V1Y3TkcyRVVTb1NHSWo3bWg5QU9OZE9vVkprMS1rQWZDT2ZxTWZNS3RfaGZ6My1RX1JaY3NqaDFpelROZEZYS08waWFOSUFWZzctaTBIbkc?oc=5",
+     "publicado": "2026-12-19T05:25:14+00:00"
+    }
+   ],
+   "publicado": "2026-12-19T05:25:14+00:00"
+  },
+  {
+   "id": "95d60099cab3",
+   "titulo": "Orçamento de 2027: Congresso aprova texto com R$ 68,7 bilhões em emendas",
+   "resumo": "",
+   "editoria": "politica",
+   "tema": "politica",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "so_pista",
+    "4_fontes",
+    "bilhao"
+   ],
+   "fontes": [
+    {
+     "fonte": "Diário da Guanabara",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNHBKdVYyenp1bmN0SFBZeEtzZ1NsT1lVT1RGWmRwUVVUazViZ1JXQVBYNUF0YTZkOHlQNldhVGQ5QjM0VHZkOGNPX3AzTzh3SDQwa2Rma0hjd0lWc1Q0TWF0TzNDYWhEaUdRb0t5UlJkNjVQSnNNd0dEcDAxT29yY1R3?oc=5",
+     "publicado": "2026-12-18T23:34:05+00:00"
+    },
+    {
+     "fonte": "Revista Soberana",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY1d5QVFNN1NIRi1MTFhTcU5TX2Fza2pRYW5zU3NwNmhXa1RQaDI1NU1WV1lIRkZHSnBRRW0zVk9CR3lLVEpSRlhram5oTkE5YlJKRkNETElOVUlWRlp4WUFKRXkxejRoY0xZTjhHUzJyVW9UbFRIRmloTWNyeTNPZ2t0SnNIZGdNWGpKSHBTeWgydXJOdHZfNWVwY2NvZ2s5WF9TY084R3NZamQwM0NEbEpLZGljTDJpTWd5bnlKTDRtTzRNRDJ5MmxaUlhjdGFBbkE?oc=5",
+     "publicado": "2026-12-19T00:21:51+00:00"
+    },
+    {
+     "fonte": "Instagram",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMX2I0ZVdyNEsxVzBfSVRUWnZoU1ZIeGhKVkxTSDNVRV9FUjZ4N3NsU0xxWlFxMmdzQmZpOXcyR0EtZHlRNS0yZG5JaHZqSUpJVXc?oc=5",
+     "publicado": "2026-12-19T03:00:50+00:00"
+    },
+    {
+     "fonte": "Claudio Dantas",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FSVQwRDdGVXJSSWlGNXlfajdEUFZVQUtxSVJHc0V0RTJFRkJPV0dDNk5BY0xlRjJqb05EbWw1LTF3M3poNVQtcER4a0lxUTlMdG5fRXZ2cU5yZjZpLVN0aVhMYzFoTU5WbVpFeEhadUxUQUJR?oc=5",
+     "publicado": "2026-12-19T15:57:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-18T23:34:05+00:00"
+  }
+ ]
+}
