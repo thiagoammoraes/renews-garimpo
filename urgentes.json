@@ -1,0 +1,123 @@
+{
+ "gerado": "2026-12-26T17:15:05+00:00",
+ "itens": [
+  {
+   "id": "38dafed4bb3a",
+   "titulo": "Morre aos 96 anos Rogério Márcico, dublador do Barney de 'Os Flintstones' e ator de 'O Rei do Gado' e 'Chiquititas'",
+   "resumo": "Morre aos 96 anos Rogério Márcico, dublador do Barney de 'Os Flintstones' e ator de 'O Rei do Gado' e 'Chiquititas' Foto 1: Divulgação/TV Globo | Foto 2: Divulgação O ator e dublador Rogério Márcico morreu aos 96 anos nesta sexta-feira (25), em Atibaia, no interior de São Paulo. ",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 4,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/26/morre-aos-96-anos-rogerio-marcico-dublador-do-barney-de-os-flintstones-e-ator-de-o-rei-do-gado-e-chiquititas.ghtml",
+     "publicado": "2026-12-26T15:53:13+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T15:53:13+00:00",
+   "sinalizado": "2026-12-26T15:55:05+00:00"
+  },
+  {
+   "id": "e0632511440b",
+   "titulo": "Motociclista morre após pneu estourar e moto bater contra defensa metálica na Raposo Tavares; filho ficou ferido",
+   "resumo": "Acidente fatal com motocicleta ocorreu no km 568 da Rodovia Raposo Tavares (SP-270), em Presidente Prudente (SP) Artesp/Divulgação Um motociclista de 59 anos morreu em um acidente na noite desta sexta-feira (25) na Rodovia Raposo Tavares (SP-270), em Presidente Prudente (SP). O f",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 4,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/26/motociclista-morre-apos-pneu-estourar-e-moto-bater-contra-defensa-metalica-na-raposo-tavares-filho-ficou-ferido.ghtml",
+     "publicado": "2026-12-26T12:48:04+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T12:48:04+00:00",
+   "sinalizado": "2026-12-26T12:50:05+00:00"
+  },
+  {
+   "id": "9d175e79e205",
+   "titulo": "Cardeal Justin Rigali morre aos 91 anos nos EUA",
+   "resumo": "O cardeal Justin Rigali, arcebispo emérito da Filadélfia, morreu no dia de Natal em St. Louis; o Papa Leo XIV lamentou a perda.",
+   "editoria": "eua",
+   "tema": "eua",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-26/cardeal-justin-rigali-morre-aos-91-anos-nos-eua",
+     "publicado": "2026-12-26T12:31:37+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/cardeal-justin-rigali-morre-aos-91-anos-nos-eua"
+    }
+   ],
+   "publicado": "2026-12-26T12:31:37+00:00",
+   "sinalizado": "2026-12-26T12:40:05+00:00"
+  },
+  {
+   "id": "095da6c45b97",
+   "titulo": "São Paulo segue com 20 mil imóveis sem energia após chuvas na véspera de Natal",
+   "resumo": "Falta de luz atingiu diferentes pontos da capital e da Grande São Paulo",
+   "editoria": "inovacao",
+   "tema": "inovacao",
+   "nota": 5,
+   "urgente": true,
+   "sinais": [
+    "veiculo",
+    "2_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Exame",
+     "tipo": "veiculo",
+     "url": "https://exame.com/brasil/sao-paulo-segue-com-20-mil-imoveis-sem-energia-apos-chuvas-na-vespera-de-natal/",
+     "publicado": "2026-12-25T16:58:56+00:00"
+    },
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://www.terra.com.br/noticias/brasil/cidades/cerca-de-40-mil-imoveis-seguem-sem-energia-em-sp-apos-apagao-na-vespera-de-natal,90a2df22d415cc6868505a26203870a28d9kel6o.html",
+     "publicado": "2026-12-25T19:15:04+00:00"
+    }
+   ],
+   "publicado": "2026-12-25T16:58:56+00:00",
+   "sinalizado": "2026-12-25T20:00:05+00:00"
+  },
+  {
+   "id": "5167611e1b56",
+   "titulo": "Cerca de 40 mil imóveis seguem sem energia em SP após apagão na véspera de Natal",
+   "resumo": "Cerca de 40 mil imóveis ainda estavam sem energia elétrica na capital paulista e na Grande São ...",
+   "editoria": "inovacao",
+   "tema": "inovacao",
+   "nota": 4,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://www.terra.com.br/noticias/brasil/cidades/cerca-de-40-mil-imoveis-seguem-sem-energia-em-sp-apos-apagao-na-vespera-de-natal,90a2df22d415cc6868505a26203870a28d9kel6o.html",
+     "publicado": "2026-12-25T19:15:04+00:00"
+    }
+   ],
+   "publicado": "2026-12-25T19:15:04+00:00",
+   "sinalizado": "2026-12-25T19:20:05+00:00"
+  }
+ ]
+}

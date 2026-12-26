@@ -1,0 +1,475 @@
+{
+ "gerado": "2026-12-26T17:10:05+00:00",
+ "gerado_brt": "26/12 14:10",
+ "candidatas": 51,
+ "itens": [
+  {
+   "id": "d7c75b575d5d",
+   "titulo": "Master: Fachin dá 5 dias para Mendonça se manifestar sobre relatoria no STF",
+   "resumo": "",
+   "editoria": "politica",
+   "tema": "politica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "5_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2pSTWk1bWVTbl8xLWYwWFFQdUctUFhFRDFmd2pVQTY1QVNBcEJLc0VpWS1IOGdRS2JBdlh2OHRhSXNfRFBmRTlWb3BVTjlPOHRpTnV6MUNNS1BocVFjQWhTYTB5QTNiMmJvZVBQWkluTHNOQkVydkkxZUtFcXFOQ091bjVZWnhJaVdHYWstemIzN0twWUlsWnJkS3A0X1J5NTN2bUt6czRFX3ND?oc=5",
+     "publicado": "2026-12-26T14:15:00+00:00"
+    },
+    {
+     "fonte": "SBT News",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRm1GWDdXRnFkcXV0Vmo0aTc2NWcyWFJBQ0I5T1ZfVm5vTVZXY3U5S2NTTVFOWFJmR1NBZmlKZXFWX3ZNR2RpT0poMFdFeE9sQlRxOXAyTHcwX3FsR05oZVR4UmRjX1RWQlJZaUZydlJnYzNFbVR5SzMtZmR4eHBvNEZSMzI2QzEybFByOFF2ZktqbDJzTm82NTRTNW5lNGNaSFlJMEV3LVlmV1E?oc=5",
+     "publicado": "2026-12-26T13:58:40+00:00"
+    },
+    {
+     "fonte": "Jurinews",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXY4Wm5RcFpWWENpMHZqa0JpWmExWnhWOEktUWxYaTBzVk5VTFU3cFNBRlNMYV9kaTNWMFFsRkpEb3RVbTZfVkRJdU5QVnpGY2RWMGFPa2ZrM2Q2eHN2ZmtDNF9IM2p4ZEZZWnVGckFUbGd4MXNIcjRfLTZvQTkzdDRmX2ppNEQxWlRMNUpLbzhRcFAyMzB1MG8wdzA3dWNrVEhuTWhyNTJpUXN5dWJuWkpwU05iendJNFNaR2JOM05wdw?oc=5",
+     "publicado": "2026-12-26T16:03:00+00:00"
+    },
+    {
+     "fonte": "ojornalismo",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdnRkZmU2dlM4N3N6ajFmN1dQSDdxWjNuUk40Qks1cXFxUzFOa2NEclJZSm1wbGxfcnUyYktTN3FSWWh0MHpNNzljTXJlZC1Ddk8zZFRQTlIzV0VzcWppbUdyYmdJU0ZVWXRWbFRmM0trQm9xQlpPWWlzdnd1UWdfdi1kdHQyRW10Wjg4dW1EanB4RWdHbXBCdHRtSHlhSXBDZ2dBSjN0QzVucE5PM1hSdjdoYkM5b1k3?oc=5",
+     "publicado": "2026-12-26T16:43:49+00:00"
+    },
+    {
+     "fonte": "Diario de Pernambuco",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMjhIcmJrMHFwWHVpT2VlekhkQm1SWGJOVm9mMDFXMDdqdEUwS3BtRVYxMVE4ZEJlTGVTbGpOV3oyWkFhYlJvZ01BYlE5TnBQUlF1M1gxMFNiWTZqcE5UNWpRS0hYeTRQM2w2NVV6RTRQeWUtMjBnNk1BOU05M1lzU0NzeFFLbG9LYUdjbElCVFFvR1NjcjU0MWlvOGhIaDJoOGNnWGhvMkdNY0ZXd2YxM29mOTZya2Q4b0tnNE5PbFhzaGJ3SnJnTmp6UnJ1cEhZX3lfVU1NZkhBSFI2SEplZ1R5TVp5WUtGd0RqMGl3MA?oc=5",
+     "publicado": "2026-12-26T16:49:41+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T13:58:40+00:00"
+  },
+  {
+   "id": "752a02bd5393",
+   "titulo": "Lula confirma Gilberto Kassab no Ministério das Cidades",
+   "resumo": "Presidente do PSD voltará à pasta que comandou no governo Dilma Rousseff. Lula também confirmou Fátima Bezerra no Ministério das Mulheres",
+   "editoria": "politica",
+   "tema": "politica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "8_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Exame",
+     "tipo": "veiculo",
+     "url": "https://exame.com/brasil/lula-confirma-gilberto-kassab-no-ministerio-das-cidades/",
+     "publicado": "2026-12-26T13:31:13+00:00"
+    },
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
+     "publicado": "2026-12-26T15:50:31+00:00"
+    },
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-convite-para-kassab-comandar-ministerio-das-cidades/",
+     "publicado": "2026-12-26T16:00:58+00:00"
+    },
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://www.metropoles.com/brasil/lula-anuncia-gilberto-kassab-como-futuro-ministro-das-cidades",
+     "publicado": "2026-12-26T16:11:53+00:00"
+    },
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://www.terra.com.br/noticias/brasil/politica/lula/lula-confirma-convite-para-kassab-comandar-ministerio-das-cidades,aa52602d958d6295c84b5494f271a58chtpy9s2t.html",
+     "publicado": "2026-12-26T16:22:20+00:00"
+    },
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://www.metropoles.com/brasil/saiba-quem-e-gilberto-kassab-que-sera-ministro-das-cidades-de-lula",
+     "publicado": "2026-12-26T16:44:28+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2026-12-26/lula-escolhe-gilberto-kassab-para-o-ministerio-das-cidades",
+     "publicado": "2026-12-26T16:01:18+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/lula-escolhe-gilberto-kassab-para-o-ministerio-das-cidades"
+    },
+    {
+     "fonte": "Blog Cenário",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGhNUU93SHZZVkQyYlZmUHpJOVNaSldHNkxXZU9KWXp5bXVLa2JQbS1UQURCNHZQSEtIeTlOcW1XTW1sR3pyelJYSlpxckRjMEJ2ekRjX2U5d2pJZnBpeHhQdlhkMWl5MmVwM1Fvd0pISkRCaWlZWi1kV0lxOHZmZm82RnhpVGJYd3hPSjMzNHJ0d3lhTmg4R3dETWtVczNQbWR4OTRFNWF0NU0?oc=5",
+     "publicado": "2026-12-26T16:30:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T13:31:13+00:00"
+  },
+  {
+   "id": "aed03998f4fa",
+   "titulo": "Papa critica hipocrisia de quem 'pede a paz, mas quer a guerra'",
+   "resumo": "",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "6_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLUtJbldCWVRWVS1VNWkxdHZIR3h1MFMxTERJSjFwdGVuaXU4RzFyQTZ1eTBYTUJxd3BnSndjMjdnSllyTFJHNTlZNVZYdnV5UkpQZkNVR09xVTZQdWRfRkF3ejNkZzJqT1Z2RjlDbURDT28yZEJxNzQ2dFFxR0ZzRG1rVGhrS00zZXZ5US1CVGFGeWJSSXhxY1VuR3l1N1pqWF9kTlRRTUlieDJ2QXh3RlRoN0hXVTBJaFFVck9peG1BWHJnZ3F1amNqbkdTcWVBZE9XRndFajJ6STBQRkJr?oc=5",
+     "publicado": "2026-12-26T12:42:00+00:00"
+    },
+    {
+     "fonte": "Renascença",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmZaNU5oWmFlcjNQeFRoMWJiUzlVVnREOHlURVJvTld1dHRXVFdTV2NmNGJyc1lFd0MtNnZ3bURsX0owSkpNZHlDaVNQNmhvbWpQaldfNVl4eHJ5X240VlFTd0p0T1dPZG5iWHEyNHpseVRTTVJsa01wR3dDakVjRW91aE82MG5sN3NJcG04cHoxMUdvaHI0Z29wRlJPZ0ZlclhKemczVXU3cFZxS0lEZF81UW_SAboBQVVfeXFMTkZ5d0UzbTlvT3JZVkRGQjl1T2lhTW45c20xZG5xanBMeEV2YTctVjk5bXM0YTZ4TFd1OFQ4M3lIMEhZNDVZaVByWDNRZlU2MGJzQW1Hc1l6UGw2Qmc4NkpKem5uTElJMEtFZkZoeGdPcWlFeGFCYTdkSGk2aDlCR3dfZFpvb2xodHdMclZ3cHZDbXFpR1FxQnBYblc5MVlNZWlVRURvUEVURU9YUFpSNUpoYXVhbWw5VUlR?oc=5",
+     "publicado": "2026-12-26T10:55:00+00:00"
+    },
+    {
+     "fonte": "Vatican News",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcXJmYU5YQXJWS2QyVk9FQmVNN3lQYnZCaTlCUnhQdEhzS1lpTmJIMGtkbUcyalM4OUVKNWRJbWtZSHN1M0xsNU81V0w0Wk52cGpnTFQ3ZFpYZlBnWVR4WW1Xcng5bTVZZUN1WWpEX0syWjh6ckFnc0xOeGg2MkFLU01JSy1md1hjRmJBei0zQ0RyZHZSZDN5VzlLNA?oc=5",
+     "publicado": "2026-12-26T11:09:00+00:00"
+    },
+    {
+     "fonte": "LeiaJá",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTG1iZjJhaTVfZVJWOW5WVGcwZ3pveFVBRWhJbHdUUEVsb29KLWIzVldIdi1jNEFhcmxZRHJTZWhEcHh6dEh5ckt6dzRVQmE3cmRCeWZnMlB1eWxyUFhGQjFwQXBJXzZRLTZDYlpsOFZtYXdKNnlycUtGc0dLYUZ4QmhUWGdkdU1UZlNsZ1QzQjlnR2FSNEtwWGVGTk5mMGo0QnRvWjl0SQ?oc=5",
+     "publicado": "2026-12-26T14:08:00+00:00"
+    },
+    {
+     "fonte": "Jornal do Brasil",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDBpYnpHdV96Y0tmclQxZHpFdEJuREhRbEQ4U0Y5c1pld3NvZnNVaXdZVmxyWHpkVDRtSkhYU3IybGptNEp0OHRxSjdleDZFQkJURHMyenBGUTgtM0R5V2pvMEVBS3YwRjFpbm9NZTRHYjZEWjQtSXBtbGhnWnVuV3g0cmVIZ1NHSFN5VjdlYUotaHl3ZnBCLXJMb3dnXzUtdU1aMXo5d2pmU3NoTmc?oc=5",
+     "publicado": "2026-12-26T15:17:00+00:00"
+    },
+    {
+     "fonte": "Rádio Rio Mar",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVBwTkhCY21PQk84aTNPV21yd3dyS05ycDlCV3gwOTItNFVUR2lTQk5BdWVvNGhTaHc3cjZMY3h2ZzRaUXJtcFR1MHg5VG5kWkV6UzZvcnBycnBKQmNpUV80OG92YWd4eU5ZeHU3UEMtb2RJZUVXdHB5NWxrd2RiMFBkaUZBZml5YVo0azZDMDl3M29yUFJWd3pR?oc=5",
+     "publicado": "2026-12-26T16:57:59+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T10:55:00+00:00"
+  },
+  {
+   "id": "47b1d6213f42",
+   "titulo": "Startup portuguesa cria sistema de inteligência artificial pessoal e em circuito fechado",
+   "resumo": "",
+   "editoria": "startups",
+   "tema": "startups",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "so_pista",
+    "5_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Executive Digest",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGFoVmlULWNfSWRZRWpoX2IzYjN4SzdwRWhKNUQtdDl0ZGtqUHFjcG54MlByNlR6SmlSR0FWWXJ0Z2xlbjVQaEhZVHF4YzA4TDU4SUlfMTNhdTNNOG5hYmduNlVyVEdnNHNwQTNnck5USjJQRGdZbnljS2V1T0p2TXhsZ2dNWENOeEQwOEJSbnR4LWprbVdyNktYbGFQeGFDRDZCdWs3UzVXSVNtQ1RTbGVwSjlVZUpwdndVbjRR?oc=5",
+     "publicado": "2026-12-26T08:18:00+00:00"
+    },
+    {
+     "fonte": "Notícias de Coimbra",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSlF5WnZaTlFqZEt4ZlFFT0dlMWd1S2xwT3VXNWwtemZhV3hRUUFWQzFLZ01RRHpxOXRIVkpPTklpSVhiLVQ0RlVlY2xiVjVmdXU4MDh1a0VDWkNsUElGT1JHWnZILURGWHBMNnVoMXJ1Wk5IYktOM0xYdGtEbDlzZG1kSVdmSzN5QWhqQ0pvQkJZYnpDZThNV1NEeXNrdmI2My1uN1NxaUtDN29kcmVVSkd5SGszYVJPbnV5cGlqVQ?oc=5",
+     "publicado": "2026-12-26T09:48:22+00:00"
+    },
+    {
+     "fonte": "dnoticias.pt",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcTZHQWhJMHpvUkZSZGJVaGQ3X3lrVW1saUMyQzlmNEFIa2NSMjZLQ1Y0TjBCMlQxUUNqRTZsMmw5WFpCbFZqNWdsZXRoWFdnNTlydE5GajFXeXBVMENfUGVEVTkyRGZGbV9lc1BTdzdGZEhtd2plTnN3RW5tek5zRFp4VzhLTFBtRExJaUVRZnZiLVdrVHRsaVd2ZTBuTDNiTThqOVFTclNqR0NhWWVTTEZOVkZkeGI4WXBCOURieEhVcV8yWU55dUV2Wk8?oc=5",
+     "publicado": "2026-12-26T09:58:00+00:00"
+    },
+    {
+     "fonte": "ZAP Notícias",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSFl1cEdCUHR1cEQzd3FvbUVfdVJ6RGFnam9jd1pQX0I4RDZtUUxvaXNOX2JxS0x3cExYRnhuVkkwU0FlMU1IT1RPZ0VWdVRTX3BIUG4xb0tfRGZlbnlPcmVQR2JjQlQ3SDJkYVNiVWh0RmQ4WjlpTmlsY0hfTklpWTZ5V3E2cTJ2ejZfX2FMRWE4b2NKVEFWdy1ubW92OW9wQ2RTdWw5dHMxZmh1YVVLZHcyVVcySU9UOTFv?oc=5",
+     "publicado": "2026-12-26T10:16:00+00:00"
+    },
+    {
+     "fonte": "Diário de Coimbra",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPXzhLSjJPbkJrWmFTZXJubHFZWW5OMnVaWkhib2ZYUnl2ejBEdl9HalQ2a05TTGRGXzRKYmQzVUVQbXRhQlppcmN3UTlZX1JwbkI0RXBCSzFVRE0tRUVsNDg5REpLMUNBM3ZJTENLSlhTWWRKVlhqcDdOdmFIZldrbWlVN25lOXpTWTc1ejlLRXZTN1RZS1laWjZ0M01HRmVtLU1hVFAzTTE3Q3F0MlRBWWhUdmJyS0pxUnlrZWx3?oc=5",
+     "publicado": "2026-12-26T16:05:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T08:18:00+00:00"
+  },
+  {
+   "id": "09b78e2effde",
+   "titulo": "Eleições no Congresso serão primeiro teste para coalizão idealizada por Lula",
+   "resumo": "Estratégia é manter Hugo e Alcolumbre no comando das Casas para blindar governo do avanço da oposição",
+   "editoria": "politica",
+   "tema": "politica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "4_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://www.cnnbrasil.com.br/politica/eleicoes-no-congresso-serao-primeiro-teste-para-coalizao-idealizada-por-lula/",
+     "publicado": "2026-12-26T06:20:13+00:00"
+    },
+    {
+     "fonte": "Juruá 24 horas",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZDc0cF9LaEU4QkFWdjAyUW9WNEh0UFV6QVRCSU1raUxTSXo1RHpUZVk0Wnl0SENhQ3VlYXA5X3hha3Z6NFR6X0tUVW5CMTVfT2U0ZUIyZDJKV1dEOXotY3RjNk5ZZmljeGdMMHl0RlNTRnpjWnhNVnpBNmpVaHJIOE15RFZ3Y1lVWHdwd01NTWd5dEJiVjNiTjdLZGctSjEwRnk0Mzc3bUhXNDZnNnc?oc=5",
+     "publicado": "2026-12-26T07:11:45+00:00"
+    },
+    {
+     "fonte": "Alagoas 24 Horas",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlJ0N1NIeF9GVHFTWGdrX0pnMEFxaXZoQU9vTlp2LTZUUkFObExocjhfMWVNRWxWY3BzV1hrYU5vRE9BbFotUTJPSF83bWZxbjFhY3E3bXR1Yk1sYVMyWGxXUU9uRndGdnpDbUZrUC04aGxNY0JDRjJ1WTFhcXducWxHYkxOY0gyQUFaWndySEdhcTQ0WjhpTEJySjZfRFIzWG9LeVU3WDlOYmFaeW5BdjBZSXpsZ1dEUFBV0gHAAUFVX3lxTE1rbW5OaGpSbVB1RzJ4Y1RrczByTkhkbTZ4NTVDVmNSZGwxZ0I2U3h1TW9pU1ZEeGlMY01tNFF2Q0JkMW1rUXkyOGROeEFPRnRiYkxmUWVoblZrOXE4dTRMYnNMVy1Va2dFQmd4UV9KMXpvQ2FwUmNyM3NLSS14dnFTeG82dTF0NU5GN0VBTEJIV3RxNXhXNkZoajdkY1VnM1pnV3h3dnJwQUJnZ2EwelhxRWtibWNGMk9YaTlJdHpqbg?oc=5",
+     "publicado": "2026-12-26T13:27:00+00:00"
+    },
+    {
+     "fonte": "Portal Terra da Luz",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDQ4TWRNbmcxZXBXa3E5bXl0aDVaMnZRb3BLbkRySWxMaXlQMzlrajgtc3U5Zm01QVhBQzRNUUpua2V3TWdVbHRCazFROGNlUXVVdHkxVFdHLVF0bUxuR203cHdVRWJXOVEzdjctMmxueHl5aHc4MkVMemw1SnJIR3JlaVd6dXRBN1NnWGYyWkFkQkp3MTVvTTF5a1BpVy1Ma2ZJ?oc=5",
+     "publicado": "2026-12-26T17:09:34+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T06:20:13+00:00"
+  },
+  {
+   "id": "35f100e9295d",
+   "titulo": "Rússia ataca Kiev horas após o fim do cessar-fogo de Natal",
+   "resumo": "A ofensiva deixou 1 morto e 14 feridos, além de causar cortes de energia na capital ucraniana",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "6_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Poder360",
+     "tipo": "veiculo",
+     "url": "https://www.poder360.com.br/poder-internacional/russia-ataca-kiev-horas-apos-o-fim-do-cessar-fogo-de-natal/",
+     "publicado": "2026-12-26T13:21:41+00:00"
+    },
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOV19JUXdqTWVXRGxZR2dZdjBOT1ZWMFlWYXNVRlJ3UTdNblkxX1Uybzg3ZV9acVU4d1Ewa05hVlA3OWVUMkk5cXJuRXR0dVEzNUx3WHZxa1JIUXVsUDVyc3BoVWdzaVpGYzBTRFowY0VBVXRMeTI3SUE4S29ua3duZ2tGMXo2YUdncXpmQkR3OVlUTGY3c1h3UnBMenBDekdJWkJZY0FwSUZoYm84c1F1R0FVaG05RExISUI4a3dXV2tUbkdjbTF0UTRvOE9EdkVLVWtDOG5Lb3YxUzU1cTFtZm9wZVNVVkluajNBTVozbkp6dDFhVjdxRlc0SFlPUQ?oc=5",
+     "publicado": "2026-12-26T15:04:00+00:00"
+    },
+    {
+     "fonte": "ES Brasil",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SMGpyTjB6elNfcFFsZUdmR0dxN3d2bE9CYl9LY2hXN0IxUE1tNjlyczJvYmpBdE1GcXpjdXFWcjE5alFqYWQ0Nm9rZ3NueDVNbS0wVTRuYTNOTzJ2cGItNE5EOUh0OVNIcHhoNFo2RTFvc0liZGNiM0U3eXE?oc=5",
+     "publicado": "2026-12-26T02:55:23+00:00"
+    },
+    {
+     "fonte": "Portal Terra da Luz",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHhQLUwwREtQR19mbkktZ21mZ2V2cE1oMWdSM0ZPRUVHTmkydFZ1X3J0enJQWFhiLUR2OTNOaHpNQUlIWmIwYVhKSm1zcUVRWjFzc0dZOUVhWTdFY2YydUdoVmN5S1pndjY5U3RlSkpMLVh0N3VNUkdjODhDNElJSFU3VTFXOVhWWktub3lNUlpNRm42R1J5NHA0dXBTcEExUzlF?oc=5",
+     "publicado": "2026-12-26T12:58:56+00:00"
+    },
+    {
+     "fonte": "Portal VV8",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZTctVnNiVE9Bbm9sQVROeTRPZmxnTHZTTG5jV3NudVJ1b1doT1BzQy1reWhmQUtJUEVEQjViQjZjdHQ1RFd0UndZbEhlM0g2aHliYklzVzhJcTdVVmhzc1ZaY0l0aU9YQ2JtY29lWURCT0lPdjRjN3QwaFN2S1NUWHVjNS1UUkZUYVZ1UXdXai1qZ18xUGozdjNITkhuRkxzVHFueUh0aw?oc=5",
+     "publicado": "2026-12-26T13:50:28+00:00"
+    },
+    {
+     "fonte": "Público",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmVZeE9jNGZpNWQ5VGZ6MnR2dUxyUEhtUXhNdWhKZEpXeFlCT1FtMDZaU3daYVliZ0htQklBWXl5c2c3blZKOGsxYnlNY0NDaDdiY2Z1bF9xRVdQdWd3cnB5eTJ6Rm9mT29PNVRVRE9kbzdsbl91Yl9ZWWpFTXlJTkZubll0UW5HemUzZ2cwdlVZelh1Nlh5Q3lBdWh4TzVoRDNZb3pDeWwwVVlrUE9VLW9GZXNQZw?oc=5",
+     "publicado": "2026-12-26T17:00:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T02:55:23+00:00"
+  },
+  {
+   "id": "2735ee8ddbf5",
+   "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+   "resumo": "Serviço oferece planos pré-pagos de 10 GB a 35 GB e dispensa chip",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "4_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Poder360",
+     "tipo": "veiculo",
+     "url": "https://www.poder360.com.br/poder-brasil/banco-do-brasil-passa-a-vender-esim-dos-correios-por-aplicativo/",
+     "publicado": "2026-12-26T01:41:58+00:00"
+    },
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://www.cnnbrasil.com.br/economia/money/negocios/banco-do-brasil-passa-a-vender-esim-dos-correios-por-aplicativo/",
+     "publicado": "2026-12-26T16:31:41+00:00"
+    },
+    {
+     "fonte": "RioPress",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnh4VDR4Y2huRTU5VGJodkRGZEJUWlhsTm1CMS1EaHliVFBqMnBGYnZpRnFXQ2l3ZlF2WHREVDFjRE9reXBldEVoVHN4U2RjdWlYN1RNNjBHVEhlUHlta2VVa1JQbkZRYXc4d3RwS1VMeDcwdnJLOVNheldYZHRvcWN2UEd5M1lYRlpnaFVacm9IUGpHM2dQdmgyblp6WFNBRFI3c01n?oc=5",
+     "publicado": "2026-12-26T01:10:02+00:00"
+    },
+    {
+     "fonte": "A Redação",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQTA0RWVfM05NRVRLdGh3M1Fqc2U2RC0xNDZCd1A0VVM2REF2ME9wWXZ3dFhsQXdyLUZHMGUzVVFTMTZjUnBvemlpdnR4N24zS09MbHNDa3NqOEg0WTRKRmhrNWN0U0ZhTVRIM21XRFFzalc5TlpmMWxLWEw0S2pwMWFfekNDWkMyVmZoa01RZHVDdw?oc=5",
+     "publicado": "2026-12-26T02:25:27+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T01:10:02+00:00"
+  },
+  {
+   "id": "08613c9a5c53",
+   "titulo": "Governador da Bahia anuncia nomes para secretariado; veja",
+   "resumo": "O governador da Bahia, Jerônimo Rodrigues (PT), anunciou neste sábado (26) os primeiros nomes que irão compor o secretariado na próxima gestão, a partir de janeiro de 2027. ➡️ Secretaria de Relações Institucionais (Serin): Adolpho Loyola; ➡️ Secretaria de Saúde (Sesab): Roberta S",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "4_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/26/governador-da-bahia-anuncia-nomes-para-secretariado.ghtml",
+     "publicado": "2026-12-26T16:01:43+00:00"
+    },
+    {
+     "fonte": "Aratu On",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUxGLWdJbkxtMWE0SEpCdTdxYjFNSGRZZ0tHSlNEQ1MzalV6QVZZeGI3SG1QdGRUdVVSaGc3VWszbHU0ZXZYd3p4b3Y5TUR3ak5nN0dBRVNVbFY3QkU3engyb3ZxSmtZbWREb0JqSTRYMS1Ham5nRDVEMm9wVzVIdE5vd2FuWGl4QlBWbWFGRS1HLWNab2c3Y0h2WHd0VmJNMmdlYTdZQl9LOFE5Q2ljQUwzWmlmSGtU?oc=5",
+     "publicado": "2026-12-26T16:25:18+00:00"
+    },
+    {
+     "fonte": "ba.gov.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbW95RUt1OGNvVmVmQ2Vna2RNTHVtYm4yWHZ4Q2ZYdVhzZDdJbkZ5YnFQSG1IS3lMdEZDV1puQm53ZUxBTmJ2bXAwYkEzNVhHcDhrNWV5SmUzbTZOcVYwaXBNNXFtTWpkam5fTUV0UHpqMDRUZy1pNHJVa3RTMVVOQW1iVmNHc2FFMFpDZm8zd2czV0l6YUlnUFhSeHZaYy1sU1VRbld2aGl1VUprdFJoc3RvdGxQckpoUEtkWVdxeVNScWllaERLaC1KZw?oc=5",
+     "publicado": "2026-12-26T16:40:59+00:00"
+    },
+    {
+     "fonte": "Blog Nossa Voz",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55cG0yQmM1V3Y1TXlhYlFjNC1tS1ZnYWhNTE16dVFha0JLV1daeTVvLS14YTN2TXE5aVlzdF85V054TlpOLWJuQS1CcXBHcjJIQ25maA?oc=5",
+     "publicado": "2026-12-26T17:03:44+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T16:01:43+00:00"
+  },
+  {
+   "id": "3105868d0483",
+   "titulo": "Mega da Virada: prêmio estimado em R$ 1 bi é 590% maior que o de 2009",
+   "resumo": "",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "so_pista",
+    "4_fontes",
+    "bilhao"
+   ],
+   "fontes": [
+    {
+     "fonte": "SBT News",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0JacW16dkdhLWpiTEZUSnhNT2xJbHNDbmNnZXNkQzBXaXZHLVpJZ1BTSFhwSnVVeXpuZDVSSEJCSnlNcnI5a2REcDhKTlJ0SERicG42eTNDUE9rNG5VMEdabmlmbVFlWHRvcUNrVFRaQS1UNXF4b1l3aUpiWFdWbk91T3JNR29UUUlSeUlpQ0V2NXJtdWJIdkZjeFRrd3VqZWtKdlBBN25aZENnMF9J?oc=5",
+     "publicado": "2026-12-26T08:30:00+00:00"
+    },
+    {
+     "fonte": "Banzeiro News",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUdMQXpzRkc2aGl3aXF3QXpKNFNBUU5vUTZZWExUVlk4OEZZMGdOTkpuLWY1YVFBRTN6NVpDUExZeUVGbFFaWGYzVXRtbEpuVTBYakdfWUZ5SkVQRTc2Z1FLQUdUSW9zTVlET2VOc1AtSUlRTk1aaHZDYUtoRTZ3UXJTVDNtSlhJdGpaTFRqdmtheW1uZzVV?oc=5",
+     "publicado": "2026-12-26T09:30:16+00:00"
+    },
+    {
+     "fonte": "nn1.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORlhUdkREUWRKNC1Rb3ZMdzUzZzBUVkt5YWUybkV5a2NHS1doWlVnQktkd0l0YnVxRXdGVmJQaXIzR3dQMlJKWkFHTF9NQ2w1MkRneE96dk51SndhWVZwWE1uZmNoZHBRd3JxWHBGVGdOMjRWYmtmLWpaSkE3WnZRb0RGN3RuOTJaMW0zM3B4amNsdzhwNkhUczNQemJ1LTJMRnhHVUVDZWZqOWxlQTB3bUpIMlRzdk9OcHJ2Vk1xQ2dMTlNITFlYZ05KNGxGQ1VXWjgta2NPajBadjR5Tm1z?oc=5",
+     "publicado": "2026-12-26T10:02:00+00:00"
+    },
+    {
+     "fonte": "JD1 Notícias",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2ZhS1B5T2VoUWN3dzZFMXdjMGJPWUloREpoMnhYckVFTjRoT1J3YUdlT1RYSHhRVnl2VjZRX0Y0MkdWRmZ6TGZpaDNGZ3hmZ3A5ekRVT2lJdk1kVU5NOUtmU09sZFhITlZMclFSQl9GSjZGeHVMNl9kcDltdHdJZmx2R0Q0Z21GT25TOU51Q2stZDdUYkE5eFJtcFlYY1BmYVJ3b21YTm1xVGRwYnk1Sm5XazNKWWwtVTBVLXZMT0ZWRnJibmotYjFB?oc=5",
+     "publicado": "2026-12-26T16:53:00+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T08:30:00+00:00"
+  },
+  {
+   "id": "1b5a76262296",
+   "titulo": "Após Natal mais quente da história, SP deve ter dia com novo calor recorde",
+   "resumo": "Após capital ter batido recorde de calor por quatro dias consecutivos, previsão do Inmet é que termômetros cheguem a 39º C neste sábado (26)",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "5_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://www.metropoles.com/sao-paulo/apos-natal-mais-quente-da-historia-sp-deve-ter-dia-com-novo-calor-recorde",
+     "publicado": "2026-12-26T05:40:20+00:00"
+    },
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://www.terra.com.br/noticias/brasil/cidades/apos-natal-mais-quente-em-83-anos-sp-pode-ter-novo-recorde-de-calor-neste-sabado,7d28c3e8c533dbd6b127d27ad297a4f2b5yg7g1w.html",
+     "publicado": "2026-12-26T10:52:17+00:00"
+    },
+    {
+     "fonte": "InfoMoney",
+     "tipo": "veiculo",
+     "url": "https://www.infomoney.com.br/brasil/apos-natal-mais-quente-em-83-anos-sp-pode-bater-novo-recorde-de-calor/",
+     "publicado": "2026-12-26T11:33:53+00:00"
+    },
+    {
+     "fonte": "Forbes",
+     "tipo": "veiculo",
+     "url": "https://forbes.com.br/geral/2026/12/cidade-de-sao-paulo-tem-natal-mais-quente-dos-ultimos-83-anos/",
+     "publicado": "2026-12-26T16:41:13+00:00"
+    },
+    {
+     "fonte": "MEON",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORVA5VkQzblFGa3l6bGNralg3S2w2aHN2MGNiZFBNQ09ER3o1bU5ndjdvc3NINGdHbkUyYS1uTkI2TFhlUXlvZjNRaWZ5TE53c1hJV1VKSTFCNVVjVWxQVUhNSldGcEczLXNnLW5EM0FSWW9GdU4wSUhHeG5GMnRfUWRjWm9OYXVjSGFtOVBGdmtrOV9zWUZ1TGI4dWtJeENm?oc=5",
+     "publicado": "2026-12-26T09:04:51+00:00"
+    }
+   ],
+   "publicado": "2026-12-26T05:40:20+00:00"
+  }
+ ]
+}
