@@ -120,8 +120,8 @@ x:
   a_cada_min: 15          # roda o X só a cada 15 min (custo); o resto roda a cada 5
   max_itens: 40
   teto_usd_mes: 15        # parou de buscar ao atingir; volta no mês seguinte
-  usd_por_item: 0.00014
-  usd_minimo_por_busca: 0.003   # estimativa conservadora do mínimo por chamada
+  usd_por_item: 0.0004     # apidojo/tweet-scraper: US$ 0,40 por mil posts
+  usd_minimo_por_busca: 0  # sem mínimo por chamada
 
 # Daily Journal (pista, como o X): últimas notícias pela API pública.
 daily_journal: {url: "https://dailyjournal.news/api/public/news", limite: 50}

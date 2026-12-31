@@ -171,12 +171,14 @@ def ler_x(estado):
     ult = xs.get("ultima_busca", 0)
     if time.time() - ult < xc["a_cada_min"] * 60 - 30:
         return [], "fora do intervalo"
-    since = int(ult or (time.time() - 3 * 3600)) - 120
-    q = "(" + " OR ".join(f"from:{c}" for c in xc["contas"]) + f") since_time:{since} -filter:replies -filter:nativeretweets"
+    since = max(int(ult or (time.time() - 3 * 3600)) - 120, int(time.time()) - 18 * 3600)
+    # este robô devolve lista vazia com since_time: e since_id:; só aceita since: com data e hora em UTC
+    desde = datetime.fromtimestamp(since, timezone.utc).strftime("%Y-%m-%d_%H:%M:%S_UTC")
+    q = "(" + " OR ".join(f"from:{c}" for c in xc["contas"]) + f") since:{desde} -filter:replies -filter:nativeretweets"
     r = requests.post(
-        "https://api.apify.com/v2/acts/kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest/run-sync-get-dataset-items",
+        "https://api.apify.com/v2/acts/apidojo~tweet-scraper/run-sync-get-dataset-items",
         params={"timeout": 120}, headers={"Authorization": f"Bearer {tok}"},
-        json={"searchTerms": [q], "maxItems": xc["max_itens"], "queryType": "Latest"}, timeout=150)
+        json={"searchTerms": [q], "maxItems": xc["max_itens"], "sort": "Latest"}, timeout=150)
     r.raise_for_status()
     dados = r.json() if r.content else []
     xs["ultima_busca"] = int(time.time())
@@ -185,7 +187,7 @@ def ler_x(estado):
     xs["gasto_usd"] = round(xs["gasto_usd"] + max(xc["usd_minimo_por_busca"], len(dados) * xc["usd_por_item"]), 4)
     out = []
     for p in dados:
-        if str(p.get("id")) in ("-1", "", "None") or p.get("isReply") or p.get("retweeted_tweet"):
+        if str(p.get("id")) in ("-1", "", "None") or p.get("isReply") or p.get("isRetweet"):
             continue
         url = p.get("url") or p.get("twitterUrl") or ""
         m = re.search(r"(?:x|twitter)\.com/([^/]+)/status", url)
