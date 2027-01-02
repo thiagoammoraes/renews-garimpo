@@ -1,0 +1,221 @@
+{
+ "gerado": "2027-01-02T14:50:05+00:00",
+ "itens": [
+  {
+   "id": "8b4c27d0bb95",
+   "titulo": "Acidente na Ponte Presidente Dutra mata motociclista e deixa ferido em Petrolina",
+   "resumo": "Acidente com moto por app deixa morto e passageiro ferido em Petrolina Ascom / PRF Um motociclista, de idade não revelada, morreu na madrugada deste sábado (2) após perder o controle do veículo e colidir contra um poste de metal na Ponte Presidente Dutra, que liga Petrolina (PE) ",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 4,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/pe/petrolina-regiao/noticia/2027/01/02/acidente-na-ponte-presidente-dutra-mata-motociclista-e-deixa-ferido-em-petrolina.ghtml",
+     "publicado": "2027-01-02T13:40:03+00:00"
+    }
+   ],
+   "publicado": "2027-01-02T13:40:03+00:00",
+   "sinalizado": "2027-01-02T13:45:05+00:00"
+  },
+  {
+   "id": "99ee2313f97f",
+   "titulo": "Após \"ocorrência de segurança\", Pix do BRB segue indisponível pelo 4° dia",
+   "resumo": "Clientes do BRB estão sem conseguir realizar transferências via Pix desde 30 de dezembro. O recebimento de valores já foi normalizado",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 10,
+   "urgente": true,
+   "sinais": [
+    "veiculo",
+    "3_fontes",
+    "pista_x"
+   ],
+   "fontes": [
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://www.metropoles.com/distrito-federal/apos-ocorrencia-de-seguranca-pix-do-brb-segue-indisponivel-pelo-4-dia",
+     "publicado": "2027-01-02T12:32:20+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2027-01-01/brb-segue-com-pix-fora-do-ar-pelo-terceiro-dia-seguido",
+     "publicado": "2027-01-01T21:30:54+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/brb-segue-com-pix-fora-do-ar-pelo-terceiro-dia-seguido"
+    },
+    {
+     "fonte": "X @leiatheinvestor",
+     "tipo": "pista_x",
+     "url": "https://x.com/leiatheinvestor/status/2139129555264647413",
+     "publicado": "2027-01-01T22:40:03+00:00",
+     "engajamento": 0
+    }
+   ],
+   "publicado": "2027-01-01T21:30:54+00:00",
+   "sinalizado": "2027-01-02T12:40:05+00:00"
+  },
+  {
+   "id": "7a01e22604e3",
+   "titulo": "Apagão no Rio deixa quase 36 mil imóveis sem luz; Copacabana é o bairro mais afetado",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Tribuna do Sertão",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT09yLWMxeDlBYXNVZE5pTml6VU5jNlVpR0xKRzZGdWEwd3huWFNnWHdBVmRfOENtQVE3VjVUSkl0dng1bnVNNDFOaDd6ZEh4aTR3VGF6OUN6a1h0VnVMaGpQeE9UTThvOUhmQmlvTG9wZ3M5TEdxdF9tODZKYlRYVmVaRUltVWFLOHN3LUlPVmY5cE1sMmh5eWt4cWNNZUNNWUU3SjFJaU5OTDdfUm82eG5nWENDMTFVRlRNb3BGUi1zdlpBY1dqbnRST2dFY3AtbmZiR1VHbkpyS1pLYlJUajJR?oc=5",
+     "publicado": "2027-01-02T01:44:00+00:00"
+    }
+   ],
+   "publicado": "2027-01-02T01:44:00+00:00",
+   "sinalizado": "2027-01-02T03:00:05+00:00"
+  },
+  {
+   "id": "f4dc67b17cc1",
+   "titulo": "Irã sofre apagão de internet e três países fecham espaço aéreo",
+   "resumo": "Após a retomada dos ataques de EUA e Israel, o acesso à internet no Irã caiu para 8% do normal e espaços aéreos foram fechados.",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2027-01-02/ira-sofre-apagao-de-internet-e-tres-paises-fecham-espaco-aereo",
+     "publicado": "2027-01-02T01:00:49+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/ira-sofre-apagao-de-internet-e-tres-paises-fecham-espaco-aereo"
+    }
+   ],
+   "publicado": "2027-01-02T01:00:49+00:00",
+   "sinalizado": "2027-01-02T01:10:05+00:00"
+  },
+  {
+   "id": "0ebcb0df785e",
+   "titulo": "Irã sofre apagão de internet e conectividade cai a 8%",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "tmc.com.br",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNemktQmVZRkVmcEhMRDd0Y3czWkJvLUc0TGdDV2JaSTYyS0pqc1hocXVlWEY0TjRnUjRKMkZiZEZ3YjBQSXFnUjE4WWs2Wjk5Q2JST3piUDFnWGRKanBndmg3VS1wT0hoNWFZUVRjQkhJX002Sy00cEUtTEMzSFVDZ21haXY1bW5RejVUVXp4dVZxVDF6U1FxSWRrY2dWdw?oc=5",
+     "publicado": "2027-01-02T00:38:46+00:00"
+    }
+   ],
+   "publicado": "2027-01-02T00:38:46+00:00",
+   "sinalizado": "2027-01-02T00:45:05+00:00"
+  },
+  {
+   "id": "3aead2dc85a4",
+   "titulo": "Apagão em Veranópolis: 283 casas seguem sem luz na Serra",
+   "resumo": "",
+   "editoria": "emalta",
+   "tema": "emalta",
+   "nota": 2,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "NB Notícias",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0NudmhFRndVQThab1cwUVZGZWhJMDZ0bW5hcElZblpITFVHZ2NSZ3RHdE5PbHlzSnJLREVEVkdvLXpLMEZmM0VJSmhGVlphWUc1Q2dRdzVubkhuMXFoZFlrbnVtbzF0cHBXQWRiOUlhVVUyeU9EVUx3S242Y0w4ZlRpTWJ2enRXdjU4SDNTbmZqekduaTEtUnVaVXF2YmVDbXc?oc=5",
+     "publicado": "2027-01-01T21:00:45+00:00"
+    }
+   ],
+   "publicado": "2027-01-01T21:00:45+00:00",
+   "sinalizado": "2027-01-01T21:45:05+00:00"
+  },
+  {
+   "id": "2874bd122720",
+   "titulo": "BRB segue com Pix fora do ar pelo terceiro dia seguido",
+   "resumo": "O Pix do BRB segue indisponível para envios, com recebimentos já normalizados, segundo o banco.",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 3,
+   "urgente": true,
+   "sinais": [
+    "so_pista"
+   ],
+   "fontes": [
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2027-01-01/brb-segue-com-pix-fora-do-ar-pelo-terceiro-dia-seguido",
+     "publicado": "2027-01-01T21:30:54+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/brb-segue-com-pix-fora-do-ar-pelo-terceiro-dia-seguido"
+    }
+   ],
+   "publicado": "2027-01-01T21:30:54+00:00",
+   "sinalizado": "2027-01-01T21:40:05+00:00"
+  },
+  {
+   "id": "c6f6602669d2",
+   "titulo": "VÍDEO: Apagão deixa cidade de difícil acesso do AC às escuras durante festividades de Réveillon",
+   "resumo": "Apagão deixa cidade isolada do Acre às escuras durante festividades de Réveillon Moradores de Jordão, cidade de difícil acesso no interior do Acre, ficaram sem energia elétrica na noite dessa quinta-feira (31) enquanto se preparavam para celebrar a chegada de 2027. Após quase trê",
+   "editoria": "inovacao",
+   "tema": "inovacao",
+   "nota": 4,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/ac/acre/noticia/2027/01/01/video-apagao-deixa-cidade-de-dificil-acesso-do-ac-as-escuras-durante-festividades-de-reveillon.ghtml",
+     "publicado": "2027-01-01T21:06:08+00:00"
+    }
+   ],
+   "publicado": "2027-01-01T21:06:08+00:00",
+   "sinalizado": "2027-01-01T21:15:05+00:00"
+  },
+  {
+   "id": "93ab242bfebd",
+   "titulo": "Light desliga energia em trechos de Copacabana em meio a apagão que já dura mais de cinco dias",
+   "resumo": "Bairro registra mais de 16 mil imóveis sem luz após apagões provocados por onda de calor no Rio de Janeiro; em toda a capital, são mais de 40 mil imóveis sem energia",
+   "editoria": "inovacao",
+   "tema": "inovacao",
+   "nota": 4,
+   "urgente": true,
+   "sinais": [
+    "veiculo"
+   ],
+   "fontes": [
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/light-desliga-energia-em-trechos-de-copacabana-em-meio-a-apagao-que-ja-dura-mais-de-cinco-dias/",
+     "publicado": "2027-01-01T17:16:32+00:00"
+    }
+   ],
+   "publicado": "2027-01-01T17:16:32+00:00",
+   "sinalizado": "2027-01-01T17:30:05+00:00"
+  }
+ ]
+}

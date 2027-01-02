@@ -1,0 +1,340 @@
+{
+ "gerado": "2027-01-02T14:45:05+00:00",
+ "gerado_brt": "02/01 11:45",
+ "candidatas": 75,
+ "itens": [
+  {
+   "id": "4c4eabc18629",
+   "titulo": "Anthropic se desculpa por compartilhar dados de conversas e de localização do Claude",
+   "resumo": "Empresa de IA enviou títulos de conversas, projetos e artefatos à Sift, fornecedora antifraude, e, em alguns casos, dados de localização; diretor de tecnologia, Rahul Patil, prometeu auditar fornecedores e práticas de coleta de dados",
+   "editoria": "ia",
+   "tema": "ia",
+   "nota": 9,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "2_fontes",
+    "pista_x"
+   ],
+   "fontes": [
+    {
+     "fonte": "Bloomberg Línea",
+     "tipo": "veiculo",
+     "url": "https://www.bloomberglinea.com.br/tech/anthropic-se-desculpa-por-compartilhar-dados-de-conversas-e-de-localizacao-do-claude/",
+     "publicado": "2027-01-01T21:57:29+00:00"
+    },
+    {
+     "fonte": "X @leiatheinvestor",
+     "tipo": "pista_x",
+     "url": "https://x.com/leiatheinvestor/status/2139368676193182111",
+     "publicado": "2027-01-02T14:30:14+00:00",
+     "engajamento": 10
+    }
+   ],
+   "publicado": "2027-01-01T21:57:29+00:00"
+  },
+  {
+   "id": "90503e8dbb8b",
+   "titulo": "EUA documentaram 19 tentativas de assassinato do Irã contra Trump e autoridades americanas; VEJA",
+   "resumo": "O presidente dos EUA, Donald Trump, discursa em um evento para sancionar a Lei Major Richard Star de Assistência aos Veteranos Americanos em Mar-a-Lago, Palm Beach, Flórida, EUA, em 28 de dezembro de 2026 REUTERS/Eric Lee A Casa Branca divulgou neste sábado (2) um documento de In",
+   "editoria": "eua",
+   "tema": "eua",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "4_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/mundo/noticia/2027/01/02/eua-documentaram-19-tentativas-de-assassinato-ira-contra-trump-e-autoridades.ghtml",
+     "publicado": "2027-01-02T12:08:36+00:00"
+    },
+    {
+     "fonte": "O Chefão da Notícia",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRnhOMVg3RVZ0RVQwdXdHZUdDcFB5MW56aDh3ZVJXRVRrQnJOWnRfTUhHVzhfMkJKTklVUktkaXJHNXpDZk15c20tNGZDY2Q5NkRyZXRsOVliNVZndTVCZE5kOWNqQWUwOExHeWhSZXNrZmxXV2hXNmtQTTJnZ2xlMVJ5ZXBiSTRmOVBKRmg4YTJBREFrYWhOSEhqY1RVRnZqRExjTjZkXy00dlBwSkdTQjhEZ0hXNWI2M3g5TnBSLS1sY1c3R2pGejlQRQ?oc=5",
+     "publicado": "2027-01-02T13:06:00+00:00"
+    },
+    {
+     "fonte": "Rondônia Dinâmica",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRVNkRUxtczJMY055V1J1X1ZUR096WXpFbXp0bjc5cGlpVEx4YlZuVEFuNWJWLU4wTDRoWldOcnk5V2ZnN3NhNTJYdk5jOENhMG81dDIwTVFiS09Pdm9EQkhndTBoeUszQ255SmRrTk56UnZXY25iZDE5M2NvRkIxVlBveGw1ZGJzM0J2blA4Ym9RRklJcW53ZUpoMms0a2VMbmFMU1BFMWNEMjRwZFpGZTQ1N1hqSzVTR1B0VXNMb1hzc1JURHdkSXozNzVlWU1YZWp6RUl6dTBCR3hXY2Y3OS1OZ09td0Rl?oc=5",
+     "publicado": "2027-01-02T13:16:00+00:00"
+    },
+    {
+     "fonte": "Revista Oeste",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GQWJHMjNFbndVUzg0UFZtU3BJSU43SUhpUW5SejJKS0pabW9JOVVmdTFvTTdZV0xIZ1k1Zm5HOVB0MXBTYXlNcWNoa2ZEVnIydTZzc0ltMjdzQnktTnVqNkFvUEZaU0ozLUw3UktzTQ?oc=5",
+     "publicado": "2027-01-02T13:40:00+00:00"
+    }
+   ],
+   "publicado": "2027-01-02T12:08:36+00:00"
+  },
+  {
+   "id": "51080c80c114",
+   "titulo": "Irã pede reunião de emergência do Conselho de Segurança após ataques de EUA e Israel",
+   "resumo": "Missão iraniana na ONU acusa os dois países de agressão, cobra responsabilização e promete resposta “firme, decisiva e consequente” The post Irã pede reunião de emergência do Conselho de Segurança após ataques de EUA e Israel appeared first on InfoMoney .",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "43_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "InfoMoney",
+     "tipo": "veiculo",
+     "url": "https://www.infomoney.com.br/mercados/ira-reuniao-emergencia-conselho-seguranca-onu/",
+     "publicado": "2027-01-02T05:22:07+00:00"
+    },
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://www.metropoles.com/mundo/ira-pede-reuniao-de-emergencia-no-conselho-da-onu-apos-ataques-dos-eua",
+     "publicado": "2027-01-02T09:49:40+00:00"
+    },
+    {
+     "fonte": "Poder360",
+     "tipo": "veiculo",
+     "url": "https://www.poder360.com.br/poder-internacional/macron-convoca-conselho-de-defesa-apos-ataque-de-israel-e-eua/",
+     "publicado": "2027-01-02T14:32:54+00:00"
+    },
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbVpFbWxsOGNvQ09jbk56QzdZaDcyZDVfVjdXYVR6ZDlfNjRQMXkwTVZqLUtpWFlnX1RkYVRpcTJvSlhFWXRuTXNQSjF2aUUtQlBVV3k5OXM4ZzRtNW9RcUtyejJGdHpERDdHNGZSb1Q2blE2emFQVUlscmduQXpHbE9xdU9FS3doeHFtZHBqMXRmWUFsb3VhcF9HNk9OMkpTbEl4MmNCUnY1VEhXUVRaeFphLU5RY0liN3ZBdFY3bkpKc2ZueVh5Q2Vmc1dtRVVUU3JGZWJMQVlSdkHSAeoBQVVfeXFMTm9QZ2ZaRGd4eFJwUy10c0lOYkpuMkd6V1JUTHp2VmFKaTliVk5jbEQ0OG4zZXJDM191akFTLU5YV1oyMFl5NVNnUGxwMGo5VTJrZGRqalBvMXVNVG9YdTMwcTNfQjBHbVc5X25UajFwRWUzZVp1dTB5QnBleGpqU0dwem5vY2RRMFZWdEcyRzZIV0o5VFQ2R2FjYTFVdU14clg5STNqMGtBaE1pZ3k3T0N4RjlEam5udDRITGpaUlJoTVB1NjktTDYxN0ZRb3VyQnJYem4wakJPYUlyaWtzVWVsWEhVYXBTVk1B?oc=5",
+     "publicado": "2027-01-02T04:24:52+00:00"
+    },
+    {
+     "fonte": "CNN",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQk5fOXNsbHNPNjJWLW9xOTV4ZnpnLTZibEdtNUlrV2ZQYkxra2pGQ1pzUjJlektjMGpLMGhaeU1aZjMxT0RtVVVrX0hnOHcyVU9IcWZleDkxX1hhVG9aUnBSZENGamV3TTNtY0txLV9YSGQ5T1ljY09VZVlRUFM5dG1HcVR0VzFCbGR0RmMtMlotWkJlRFpRZlFUSFpEUzhNTEVLVFhvVDJSNlJseWlIai01QjI?oc=5",
+     "publicado": "2027-01-02T05:04:55+00:00"
+    },
+    {
+     "fonte": "R7",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRW9aMUVEbGV2a2t1UVhHWXhGcWVpOF85ZWxQUHFqY0QweU9IeU9mSHVDYkZyakpGODRwSG9jcUlKZ1dka3NveEZEMnF1c0tyTFhEYjhJTGRpVVNGMndzQ0t3aFBiSmZPV1lSNXVheG9MZnlYLXlDeGdLc0NQN243dDNhYnB1aTlyZEpWd1hOSXdETmpWQ2txaW8wSzVKN3QtLUlkOUMzUjZUejZwek50alhreHZZbjBJbnE3QWlKVQ?oc=5",
+     "publicado": "2027-01-02T09:40:59+00:00"
+    },
+    {
+     "fonte": "Metrópoles",
+     "tipo": "veiculo",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3ZvenZSWFJtVElYMlpyRnV3RHRZLVFFc2lCdHJSV21pM1NJYU0xQVR3dE9QdnJpTXFUamVQUjZXV1ZiSzJLbmRoTERYdE5tWjhOZHNvclRFNktYbmhXYVZFaDRYVDA5cHBEaVRRNEVtMVl6UjdHcTI4a2k0UmJwSmR6Q1ZuRHJkUEdIcWEycVk2VkVNa3JRbERkY3BSU0txRnl6bTlB?oc=5",
+     "publicado": "2027-01-02T09:49:00+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2027-01-02/ira-pede-reuniao-de-emergencia-da-onu-apos-ataques-dos-eua-e-israel",
+     "publicado": "2027-01-02T04:30:35+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/ira-pede-reuniao-de-emergencia-da-onu-apos-ataques-dos-eua-e-israel"
+    }
+   ],
+   "publicado": "2027-01-02T03:28:00+00:00"
+  },
+  {
+   "id": "2eab4e7204e8",
+   "titulo": "China e Rússia enviam representantes de nível mais alto que os EUA para a posse de Lula",
+   "resumo": "Presidente Luiz Inácio Lula da Silva Ricardo Stuckert. O governo chinês vai enviar para a posse do presidente Luiz Inácio Lula da Silva (PT), marcada para a próxima terça-feira (5), um representante no nível de vice-chefe de governo. O nome ainda não foi divulgado. Maior comprado",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 8,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "4_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/politica/noticia/2027/01/02/china-e-russia-enviam-representantes-de-nivel-mais-alto-que-os-eua-para-a-posse-de-lula.ghtml",
+     "publicado": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2027-01-02/china-e-russia-enviam-representantes-de-nivel-mais-alto-que-os-eua-a-posse",
+     "publicado": "2027-01-02T03:16:07+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/china-e-russia-enviam-representantes-de-nivel-mais-alto-que-os-eua-a-posse"
+    },
+    {
+     "fonte": "SpaceMoney",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEUtZDZSWlhvcmg5c0QtbmNGUDhLMWdDcmlZdmpob29WYmFVb0pxbWJlU0FhUmlsc1FhbG5wTVRXTkU5a3NJLXppTExvbm5jSnN6ei1xeXNLU2RjVC1NNDVJbS0xV3ZHc05zNS1nOC1BNTNmbVpMbGZSb0lWUmhBMjRjdzg?oc=5",
+     "publicado": "2027-01-02T03:25:00+00:00"
+    },
+    {
+     "fonte": "Blog do Rodrigo Ferraz",
+     "tipo": "pista",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRlFBTzI5SGp3ZEo0clpKM1VIVmRLdVlFS194X1NxNldvSm85OTk0MllOc05oamJUN1lTb3VLSDhtc2djYnRCM3hWY2RlRVRnUmtsZXVkZlNWZU9EZVVZdXJ1ZDVIdGRUX0IycXZ0cmxpZk9NOE1UWXNjcHJ4SEVWWDYzVV9OTEQyNnl4NnUxb25Id0FaLWJ1NHd4OEpCTUN2MUFYNTlWbHpCSkJzTXJBY29pQnEwMEdIQmIzRTFIdDMwSmo4U05VNHFB?oc=5",
+     "publicado": "2027-01-02T14:20:00+00:00"
+    }
+   ],
+   "publicado": "2027-01-02T03:00:00+00:00"
+  },
+  {
+   "id": "46c6a6b86574",
+   "titulo": "Trump says \"Obama folded on Iran and gave them billions in cash\"",
+   "resumo": "Trump says \"Obama folded on Iran and gave them billions in cash\"",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "so_pista",
+    "pista_x",
+    "bilhao"
+   ],
+   "fontes": [
+    {
+     "fonte": "X @Kalshi",
+     "tipo": "pista_x",
+     "url": "https://x.com/Kalshi/status/2139369824409288710",
+     "publicado": "2027-01-02T14:34:48+00:00",
+     "engajamento": 37
+    }
+   ],
+   "publicado": "2027-01-02T14:34:48+00:00"
+  },
+  {
+   "id": "20969e294ade",
+   "titulo": "GPA conclui recuperação extrajudicial (RE) e reduz dívida líquida em R$ 2,1 bi",
+   "resumo": "A reestruturação incluiu a captação de R$ 200 milhões em novos recursos, por meio de debêntures, operações de risco sacado e linhas de crédito, com prazo de dois anos e remuneração equivalente à taxa DI mais 2,5% ao ano The post GPA conclui recuperação extrajudicial (RE) e reduz ",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "2_fontes",
+    "bilhao"
+   ],
+   "fontes": [
+    {
+     "fonte": "InfoMoney",
+     "tipo": "veiculo",
+     "url": "https://www.infomoney.com.br/business/gpa-conclui-recuperacao-extrajudicial-re-e-reduz-divida-liquida-em-r-21-bi/",
+     "publicado": "2027-01-02T14:19:37+00:00"
+    },
+    {
+     "fonte": "Daily Journal",
+     "tipo": "pista",
+     "url": "https://dailyjournal.news/news/2027-01-02/gpa-conclui-recuperacao-extrajudicial-e-reduz-divida-liquida-em-r-21-bi",
+     "publicado": "2027-01-02T14:30:52+00:00",
+     "api_url": "https://dailyjournal.news/api/public/news/gpa-conclui-recuperacao-extrajudicial-e-reduz-divida-liquida-em-r-21-bi"
+    }
+   ],
+   "publicado": "2027-01-02T14:19:37+00:00"
+  },
+  {
+   "id": "a05a0f0b069e",
+   "titulo": "Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista",
+   "resumo": "O aumento dos custos de energia e das taxas de hipoteca é \"quase inevitável\" se a recente escalada de tensões entre os EUA, Israel e Irã continuar, afirma o professor Mohamed El-Erian.",
+   "editoria": "finance",
+   "tema": "finance",
+   "nota": 7,
+   "urgente": false,
+   "sinais": [
+    "veiculo",
+    "3_fontes"
+   ],
+   "fontes": [
+    {
+     "fonte": "BBC",
+     "tipo": "veiculo",
+     "url": "https://www.bbc.com/portuguese/articles/cmx22qwyg40eo?at_medium=RSS&at_campaign=rss",
+     "publicado": "2027-01-02T13:47:37+00:00"
+    },
+    {
+     "fonte": "Terra",
+     "tipo": "veiculo",
+     "url": "https://www.terra.com.br/noticias/mundo/conflito-no-oriente-medio-pode-deixar-mundo-mais-perto-de-recessao-alerta-economista,086a474ec96a7de9efb64abc3b25da04nitfwu69.html",
+     "publicado": "2027-01-02T13:52:18+00:00"
+    },
+    {
+     "fonte": "G1",
+     "tipo": "veiculo",
+     "url": "https://g1.globo.com/economia/noticia/2027/01/02/conflito-no-oriente-medio-pode-deixar-mundo-mais-perto-de-recessao-alerta-economista.ghtml",
+     "publicado": "2027-01-02T14:14:59+00:00"
+    }
+   ],
+   "publicado": "2027-01-02T13:47:37+00:00"
+  },
+  {
+   "id": "6f9129c6b2c7",
+   "titulo": "Franklin Templeton predicts AI will reveal Satoshi Nakamoto's identity this year",
+   "resumo": "Franklin Templeton predicts AI will reveal Satoshi Nakamoto's identity this year 25% chance Satoshi moves any Bitcoin before 2028",
+   "editoria": "ia",
+   "tema": "ia",
+   "nota": 6,
+   "urgente": false,
+   "sinais": [
+    "so_pista",
+    "pista_x"
+   ],
+   "fontes": [
+    {
+     "fonte": "X @Kalshi",
+     "tipo": "pista_x",
+     "url": "https://x.com/Kalshi/status/2139371133069647936",
+     "publicado": "2027-01-02T14:40:00+00:00",
+     "engajamento": 3
+    }
+   ],
+   "publicado": "2027-01-02T14:40:00+00:00"
+  },
+  {
+   "id": "8cb1d74d4bf1",
+   "titulo": "JUST IN: Trump declares Iran has no economy, no navy, no air force, no money. https://t.co/tGp8VLbuiQ",
+   "resumo": "JUST IN: Trump declares Iran has no economy, no navy, no air force, no money. https://t.co/tGp8VLbuiQ",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 6,
+   "urgente": false,
+   "sinais": [
+    "so_pista",
+    "pista_x"
+   ],
+   "fontes": [
+    {
+     "fonte": "X @Polymarket",
+     "tipo": "pista_x",
+     "url": "https://x.com/Polymarket/status/2139370126390505866",
+     "publicado": "2027-01-02T14:36:00+00:00",
+     "engajamento": 95
+    }
+   ],
+   "publicado": "2027-01-02T14:36:00+00:00"
+  },
+  {
+   "id": "613c787c9878",
+   "titulo": "JUST IN: Trump says Obama folded to Iran \"just like a deck of cards.\" https://t.co/VUKbYCvIVX",
+   "resumo": "JUST IN: Trump says Obama folded to Iran \"just like a deck of cards.\" https://t.co/VUKbYCvIVX",
+   "editoria": "geopolitica",
+   "tema": "geopolitica",
+   "nota": 6,
+   "urgente": false,
+   "sinais": [
+    "so_pista",
+    "pista_x"
+   ],
+   "fontes": [
+    {
+     "fonte": "X @Polymarket",
+     "tipo": "pista_x",
+     "url": "https://x.com/Polymarket/status/2139369371382558722",
+     "publicado": "2027-01-02T14:33:00+00:00",
+     "engajamento": 114
+    }
+   ],
+   "publicado": "2027-01-02T14:33:00+00:00"
+  }
+ ]
+}
